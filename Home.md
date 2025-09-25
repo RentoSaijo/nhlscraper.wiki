@@ -1,1 +1,1 @@
-# Please see below pages for all relevant API documentation.
+### Here, I will document all NHL endpoints.
