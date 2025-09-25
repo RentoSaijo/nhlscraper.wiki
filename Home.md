@@ -1,1 +1,1 @@
-Welcome to the nhlscraper wiki!
+### Please see below pages for all relevant API documentation.
