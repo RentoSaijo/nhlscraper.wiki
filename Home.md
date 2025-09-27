@@ -8,11 +8,9 @@ https://api-web.nhle.com/
 ## EDGE
 
 ### Goalie Shot Location
-#### Path
 ```
 /v1/edge/goalie-shot-location-detail/{playerId}/{season}/{gameType}
 ```
-#### Parameters
 - `playerId` Player ID
 - `season` Season in YYYYYYYY
 - `gameType` 2=regular season, 3=playoffs
