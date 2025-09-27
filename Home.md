@@ -1,6 +1,7 @@
 # NHL API (1)
 ## Base
 ```
+https://api-web.nhle.com/
 ```
 
 # NHL API (2)
