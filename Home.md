@@ -16,11 +16,9 @@ https://api-web.nhle.com/
 - `gameType` 2=regular season, 3=playoffs
 
 ### Team Detail
-#### Path
 ```
 /v1/edge/team-detail/{teamId}/{season}/{gameType}
 ```
-#### Parameters
 - `teamId` Team ID
 - `season` Season in YYYYYYYY
 - `gameType` 2=regular season, 3=playoffs
