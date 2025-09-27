@@ -23,6 +23,16 @@ https://api-web.nhle.com/
 - `season` Season in YYYYYYYY
 - `gameType` 2=regular season, 3=playoffs
 
+### Team Skating Distance Top 10
+```
+/v1/edge/team-skating-distance-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}
+```
+- `positions`
+- `strength`
+- `sortBy`
+- `season` Season in YYYYYYYY
+- `gameType` 2=regular season, 3=playoffs
+
 # NHL API (2)
 ## Base
 ```
