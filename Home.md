@@ -1,77 +1,3 @@
-### score
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/score/{date}`
-
-**URL template:** `https://api-web.nhle.com/v1/score/{date}`
-
-**Path parameters:**
-|name |regex                      |
-|:----|:--------------------------|
-|date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
-
-**Query parameters (documented):** (none)
-
----
-
-### score_now
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/score/now`
-
-**URL template:** `https://api-web.nhle.com/v1/score/now`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### scoreboard
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/scoreboard/{date}`
-
-**URL template:** `https://api-web.nhle.com/v1/scoreboard/{date}`
-
-**Path parameters:**
-|name |regex                      |
-|:----|:--------------------------|
-|date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
-
-**Query parameters (documented):** (none)
-
----
-
-### scoreboard_now
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/scoreboard/now`
-
-**URL template:** `https://api-web.nhle.com/v1/scoreboard/now`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### scoreboard_team_now
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/scoreboard/{team}/now`
-
-**URL template:** `https://api-web.nhle.com/v1/scoreboard/{team}/now`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|team |\w{3} |
-
-**Query parameters (documented):** (none)
-
----
-
 ### season
 **Base URL:** `https://api-web.nhle.com/`
 
@@ -150,19 +76,6 @@
 |name |regex                      |
 |:----|:--------------------------|
 |date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
-
-**Query parameters (documented):** (none)
-
----
-
-### standings_now
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/standings/now`
-
-**URL template:** `https://api-web.nhle.com/v1/standings/now`
-
-**Path parameters:** (none)
 
 **Query parameters (documented):** (none)
 
