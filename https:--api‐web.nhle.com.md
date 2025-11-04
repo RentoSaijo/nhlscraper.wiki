@@ -1043,6 +1043,38 @@
 
 ---
 
+### score
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/score/{date}`
+
+**URL template:** `https://api-web.nhle.com/v1/score/{date}`
+
+**Path parameters:**
+|name |regex                      |
+|:----|:--------------------------|
+|date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+### scoreboard
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/scoreboard/{date}`
+
+**URL template:** `https://api-web.nhle.com/v1/scoreboard/{date}`
+
+**Path parameters:**
+|name |regex                      |
+|:----|:--------------------------|
+|date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
+
+**Query parameters (documented):** (none)
+
+---
+
 # Playoff
 
 ## meta_playoff_series
