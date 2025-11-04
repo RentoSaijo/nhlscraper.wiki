@@ -1,20 +1,3 @@
-### schedule_playoff_series
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/schedule/playoff-series/{season}/{seriesLetter}`
-
-**URL template:** `https://api-web.nhle.com/v1/schedule/playoff-series/{season}/{seriesLetter}`
-
-**Path parameters:**
-|name         |regex    |
-|:------------|:--------|
-|season       |[0-9]{8} |
-|seriesLetter |\w       |
-
-**Query parameters (documented):** (none)
-
----
-
 ### score
 **Base URL:** `https://api-web.nhle.com/`
 
