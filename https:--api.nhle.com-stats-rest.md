@@ -64,7 +64,7 @@
 
 ---
 
-### db_glossary
+## db_glossary
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/glossary`
@@ -80,7 +80,7 @@
 
 ---
 
-### db_ping
+## db_ping
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `ping`
@@ -113,7 +113,7 @@
 
 # Team
 
-### db_franchise
+## db_franchise
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/franchise`
@@ -131,7 +131,7 @@
 
 # Game
 
-### db_game
+## db_game
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/game`
@@ -147,7 +147,7 @@
 
 ---
 
-### db_shiftcharts
+## db_shiftcharts
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/shiftcharts`
@@ -165,7 +165,7 @@
 
 # Goalie
 
-### db_goalie
+## db_goalie
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/goalie/{report}`
@@ -194,7 +194,7 @@
 
 ---
 
-### db_leaders_goalies
+## db_leaders_goalies
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/leaders/goalies/{attribute}`
@@ -211,7 +211,7 @@
 
 ---
 
-### db_milestones_goalies
+## db_milestones_goalies
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/milestones/goalies`
@@ -229,7 +229,7 @@
 
 # Skater
 
-### db_skater
+## db_skater
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/skater/{report}`
@@ -258,7 +258,7 @@
 
 ---
 
-### db_leaders_skaters
+## db_leaders_skaters
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/leaders/skaters/{attribute}`
@@ -275,7 +275,7 @@
 
 ---
 
-### db_milestones_skaters
+## db_milestones_skaters
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/milestones/skaters`
@@ -293,7 +293,7 @@
 
 # Player
 
-### db_players
+## db_players
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/players`
@@ -311,7 +311,7 @@
 
 # League
 
-### db_season
+## db_season
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/season`
@@ -329,7 +329,7 @@
 
 # Team
 
-### db_team
+## db_team
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/team`
@@ -345,7 +345,7 @@
 
 ---
 
-### db_team_id
+## db_team_id
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/team/id/{id}`
@@ -362,7 +362,7 @@
 
 ---
 
-### db_team_report
+## db_team_report
 **Base URL:** `https://api.nhle.com/stats/rest/`
 
 **Path template:** `{lang}/team/{report}`
