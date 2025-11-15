@@ -946,166 +946,6 @@
 
 ---
 
-# Other
-
-## location
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/location`
-
-**URL template:** `https://api-web.nhle.com/v1/location`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-## network_tv_schedule
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/network/tv-schedule/{date}`
-
-**URL template:** `https://api-web.nhle.com/v1/network/tv-schedule/{date}`
-
-**Path parameters:**
-|name |regex                      |
-|:----|:--------------------------|
-|date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## partner_game_now
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/partner-game/{countryCode}/now`
-
-**URL template:** `https://api-web.nhle.com/v1/partner-game/{countryCode}/now`
-
-**Path parameters:**
-|name        |regex |
-|:-----------|:-----|
-|countryCode |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-## postal_lookup
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/postal-lookup/{postalCode}`
-
-**URL template:** `https://api-web.nhle.com/v1/postal-lookup/{postalCode}`
-
-**Path parameters:**
-|name       |regex |
-|:----------|:-----|
-|postalCode |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-## smartlinks
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/smartlinks`
-
-**URL template:** `https://api-web.nhle.com/v1/smartlinks`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):**
-|name   |type   |
-|:------|:------|
-|handle |string |
-
----
-
-## where_to_watch
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/where-to-watch`
-
-**URL template:** `https://api-web.nhle.com/v1/where-to-watch`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):**
-|name    |type   |
-|:-------|:------|
-|include |string |
-
----
-
-# Draft
-
-## draft_picks
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/draft/picks/{year}/{round}`
-
-**URL template:** `https://api-web.nhle.com/v1/draft/picks/{year}/{round}`
-
-**Path parameters:**
-|name  |regex      |
-|:-----|:----------|
-|year  |[0-9]{4}   |
-|round |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## draft_picks_all
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/draft/picks/{year}/all`
-
-**URL template:** `https://api-web.nhle.com/v1/draft/picks/{year}/all`
-
-**Path parameters:**
-|name |regex    |
-|:----|:--------|
-|year |[0-9]{4} |
-
-**Query parameters (documented):** (none)
-
----
-
-## draft_rankings
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/draft/rankings/{year}/{rankingCategory}`
-
-**URL template:** `https://api-web.nhle.com/v1/draft/rankings/{year}/{rankingCategory}`
-
-**Path parameters:**
-|name            |regex |
-|:---------------|:-----|
-|year            |NA    |
-|rankingCategory |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-## draft_tracker_picks_now
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/draft-tracker/picks/now`
-
-**URL template:** `https://api-web.nhle.com/v1/draft-tracker/picks/now`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
 # Game
 
 ## gamecenter_boxscore
@@ -1252,6 +1092,42 @@
 
 ---
 
+# Event
+
+## ppt_replay
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/ppt-replay/{gameId}/{eventNumber}`
+
+**URL template:** `https://api-web.nhle.com/v1/ppt-replay/{gameId}/{eventNumber}`
+
+**Path parameters:**
+|name        |regex |
+|:-----------|:-----|
+|gameId      |NA    |
+|eventNumber |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## ppt_replay_goal
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/ppt-replay/goal/{gameId}/{eventNumber}`
+
+**URL template:** `https://api-web.nhle.com/v1/ppt-replay/goal/{gameId}/{eventNumber}`
+
+**Path parameters:**
+|name        |regex |
+|:-----------|:-----|
+|gameId      |NA    |
+|eventNumber |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
 # Playoff
 
 ## meta_playoff_series
@@ -1320,38 +1196,160 @@
 
 ---
 
-# Event
+# Draft
 
-## ppt_replay
+## draft_picks
 **Base URL:** `https://api-web.nhle.com/`
 
-**Path template:** `v1/ppt-replay/{gameId}/{eventNumber}`
+**Path template:** `v1/draft/picks/{year}/{round}`
 
-**URL template:** `https://api-web.nhle.com/v1/ppt-replay/{gameId}/{eventNumber}`
+**URL template:** `https://api-web.nhle.com/v1/draft/picks/{year}/{round}`
 
 **Path parameters:**
-|name        |regex |
-|:-----------|:-----|
-|gameId      |NA    |
-|eventNumber |NA    |
+|name  |regex      |
+|:-----|:----------|
+|year  |[0-9]{4}   |
+|round |[0-9]{1,2} |
 
 **Query parameters (documented):** (none)
 
 ---
 
-## ppt_replay_goal
+## draft_picks_all
 **Base URL:** `https://api-web.nhle.com/`
 
-**Path template:** `v1/ppt-replay/goal/{gameId}/{eventNumber}`
+**Path template:** `v1/draft/picks/{year}/all`
 
-**URL template:** `https://api-web.nhle.com/v1/ppt-replay/goal/{gameId}/{eventNumber}`
+**URL template:** `https://api-web.nhle.com/v1/draft/picks/{year}/all`
 
 **Path parameters:**
-|name        |regex |
-|:-----------|:-----|
-|gameId      |NA    |
-|eventNumber |NA    |
+|name |regex    |
+|:----|:--------|
+|year |[0-9]{4} |
 
 **Query parameters (documented):** (none)
 
 ---
+
+## draft_rankings
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/draft/rankings/{year}/{rankingCategory}`
+
+**URL template:** `https://api-web.nhle.com/v1/draft/rankings/{year}/{rankingCategory}`
+
+**Path parameters:**
+|name            |regex |
+|:---------------|:-----|
+|year            |NA    |
+|rankingCategory |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## draft_tracker_picks_now
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/draft-tracker/picks/now`
+
+**URL template:** `https://api-web.nhle.com/v1/draft-tracker/picks/now`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):** (none)
+
+---
+
+# Other
+
+## location
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/location`
+
+**URL template:** `https://api-web.nhle.com/v1/location`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):** (none)
+
+---
+
+## network_tv_schedule
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/network/tv-schedule/{date}`
+
+**URL template:** `https://api-web.nhle.com/v1/network/tv-schedule/{date}`
+
+**Path parameters:**
+|name |regex                      |
+|:----|:--------------------------|
+|date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## partner_game_now
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/partner-game/{countryCode}/now`
+
+**URL template:** `https://api-web.nhle.com/v1/partner-game/{countryCode}/now`
+
+**Path parameters:**
+|name        |regex |
+|:-----------|:-----|
+|countryCode |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## postal_lookup
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/postal-lookup/{postalCode}`
+
+**URL template:** `https://api-web.nhle.com/v1/postal-lookup/{postalCode}`
+
+**Path parameters:**
+|name       |regex |
+|:----------|:-----|
+|postalCode |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## smartlinks
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/smartlinks`
+
+**URL template:** `https://api-web.nhle.com/v1/smartlinks`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):**
+|name   |type   |
+|:------|:------|
+|handle |string |
+
+---
+
+## where_to_watch
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/where-to-watch`
+
+**URL template:** `https://api-web.nhle.com/v1/where-to-watch`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):**
+|name    |type   |
+|:-------|:------|
+|include |string |
