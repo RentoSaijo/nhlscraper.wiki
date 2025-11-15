@@ -545,6 +545,38 @@
 
 ---
 
+### smartlinks
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/smartlinks`
+
+**URL template:** `https://api-web.nhle.com/v1/smartlinks`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):**
+|name   |type   |
+|:------|:------|
+|handle |string |
+
+---
+
+### where_to_watch
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/where-to-watch`
+
+**URL template:** `https://api-web.nhle.com/v1/where-to-watch`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):**
+|name    |type   |
+|:-------|:------|
+|include |string |
+
+---
+
 ## schedule
 **Base URL:** `https://api-web.nhle.com/`
 
@@ -572,6 +604,48 @@
 |name |regex                      |
 |:----|:--------------------------|
 |date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+### season
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/season`
+
+**URL template:** `https://api-web.nhle.com/v1/season`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):** (none)
+
+---
+
+### standings
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/standings/{date}`
+
+**URL template:** `https://api-web.nhle.com/v1/standings/{date}`
+
+**Path parameters:**
+|name |regex                      |
+|:----|:--------------------------|
+|date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+### standings_season
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/standings-season`
+
+**URL template:** `https://api-web.nhle.com/v1/standings-season`
+
+**Path parameters:** (none)
 
 **Query parameters (documented):** (none)
 
