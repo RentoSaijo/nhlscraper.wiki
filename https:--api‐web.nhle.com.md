@@ -545,7 +545,7 @@
 
 ---
 
-### smartlinks
+## smartlinks
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/smartlinks`
@@ -561,7 +561,7 @@
 
 ---
 
-### where_to_watch
+## where_to_watch
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/where-to-watch`
@@ -576,6 +576,8 @@
 |include |string |
 
 ---
+
+# League
 
 ## schedule
 **Base URL:** `https://api-web.nhle.com/`
@@ -609,7 +611,7 @@
 
 ---
 
-### season
+## season
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/season`
@@ -622,7 +624,7 @@
 
 ---
 
-### standings
+## standings
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/standings/{date}`
@@ -638,7 +640,7 @@
 
 ---
 
-### standings_season
+## standings_season
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/standings-season`
