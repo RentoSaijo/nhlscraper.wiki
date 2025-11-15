@@ -32,23 +32,6 @@
 
 ---
 
-### skater_stats_leaders_current
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/skater-stats-leaders/current`
-
-**URL template:** `https://api-web.nhle.com/v1/skater-stats-leaders/current`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):**
-|name       |type   |
-|:----------|:------|
-|categories |string |
-|limit      |int    |
-
----
-
 ### smartlinks
 **Base URL:** `https://api-web.nhle.com/`
 
@@ -107,38 +90,6 @@
 |name    |type   |
 |:-------|:------|
 |include |string |
-
----
-
-### wsc_game_story
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/wsc/game-story/{gameId}`
-
-**URL template:** `https://api-web.nhle.com/v1/wsc/game-story/{gameId}`
-
-**Path parameters:**
-|name   |regex |
-|:------|:-----|
-|gameId |\d+   |
-
-**Query parameters (documented):** (none)
-
----
-
-### wsc_play_by_play
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/wsc/play-by-play/{gameId}`
-
-**URL template:** `https://api-web.nhle.com/v1/wsc/play-by-play/{gameId}`
-
-**Path parameters:**
-|name   |regex |
-|:------|:-----|
-|gameId |\d+   |
-
-**Query parameters (documented):** (none)
 
 ---
 
