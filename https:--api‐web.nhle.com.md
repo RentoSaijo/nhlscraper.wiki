@@ -16,7 +16,7 @@
 
 ---
 
-### schedule_now
+## schedule_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/schedule/now`
@@ -45,7 +45,7 @@
 
 ---
 
-### schedule_calendar_now
+## schedule_calendar_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/schedule-calendar/now`
@@ -87,7 +87,7 @@
 
 ---
 
-### standings_now
+## standings_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/standings/now`
@@ -115,7 +115,7 @@
 
 # Team
 
-### club_schedule_month
+## club_schedule_month
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/club-schedule/{team}/month/{month}`
@@ -132,7 +132,7 @@
 
 ---
 
-### club_schedule_month_now
+## club_schedule_month_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/club-schedule/{team}/month/now`
@@ -148,7 +148,7 @@
 
 ---
 
-### club_schedule_season
+## club_schedule_season
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/club-schedule-season/{team}/{season}`
@@ -165,7 +165,7 @@
 
 ---
 
-### club_schedule_season_now
+## club_schedule_season_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/club-schedule-season/{team}/now`
@@ -181,7 +181,7 @@
 
 ---
 
-### club_schedule_week
+## club_schedule_week
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/club-schedule/{team}/week/{date}`
@@ -198,7 +198,7 @@
 
 ---
 
-### club_schedule_week_now
+## club_schedule_week_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/club-schedule/{team}/week/now`
@@ -214,7 +214,7 @@
 
 ---
 
-### club_stats
+## club_stats
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/club-stats/{team}/{season}/{gameType}`
@@ -232,7 +232,7 @@
 
 ---
 
-### club_stats_now
+## club_stats_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/club-stats/{team}/now`
@@ -264,7 +264,7 @@
 
 ---
 
-### edge_team_detail
+## edge_team_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-detail/{teamId}/{season}/{gameType}`
@@ -282,7 +282,7 @@
 
 ---
 
-### edge_team_detail_now
+## edge_team_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-detail/{teamId}/now`
@@ -298,7 +298,7 @@
 
 ---
 
-### edge_team_landing
+## edge_team_landing
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-landing/{season}/{gameType}`
@@ -315,7 +315,7 @@
 
 ---
 
-### edge_team_landing_now
+## edge_team_landing_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-landing/now`
@@ -328,7 +328,7 @@
 
 ---
 
-### edge_team_shot_location_detail
+## edge_team_shot_location_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-shot-location-detail/{teamId}/{season}/{gameType}`
@@ -346,7 +346,7 @@
 
 ---
 
-### edge_team_shot_location_detail_now
+## edge_team_shot_location_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-shot-location-detail/{teamId}/now`
@@ -362,7 +362,7 @@
 
 ---
 
-### edge_team_shot_location_top_10
+## edge_team_shot_location_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-shot-location-top-10/{position}/{category}/{sortBy}/{season}/{gameType}`
@@ -382,7 +382,7 @@
 
 ---
 
-### edge_team_shot_location_top_10_now
+## edge_team_shot_location_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-shot-location-top-10/{position}/{category}/{sortBy}/now`
@@ -400,7 +400,7 @@
 
 ---
 
-### edge_team_shot_speed_detail
+## edge_team_shot_speed_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-shot-speed-detail/{teamId}/{season}/{gameType}`
@@ -418,7 +418,7 @@
 
 ---
 
-### edge_team_shot_speed_detail_now
+## edge_team_shot_speed_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-shot-speed-detail/{teamId}/now`
@@ -434,7 +434,7 @@
 
 ---
 
-### edge_team_skating_distance_detail
+## edge_team_skating_distance_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-skating-distance-detail/{teamId}/{season}/{gameType}`
@@ -452,7 +452,7 @@
 
 ---
 
-### edge_team_skating_distance_detail_now
+## edge_team_skating_distance_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-skating-distance-detail/{teamId}/now`
@@ -468,7 +468,7 @@
 
 ---
 
-### edge_team_skating_distance_top_10
+## edge_team_skating_distance_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-skating-distance-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
@@ -488,7 +488,7 @@
 
 ---
 
-### edge_team_skating_distance_top_10_now
+## edge_team_skating_distance_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-skating-distance-top-10/{positions}/{strength}/{sortBy}/now`
@@ -506,7 +506,7 @@
 
 ---
 
-### edge_team_skating_speed_detail
+## edge_team_skating_speed_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-skating-speed-detail/{teamId}/{season}/{gameType}`
@@ -524,7 +524,7 @@
 
 ---
 
-### edge_team_skating_speed_detail_now
+## edge_team_skating_speed_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-skating-speed-detail/{teamId}/now`
@@ -540,7 +540,7 @@
 
 ---
 
-### edge_team_skating_speed_top_10
+## edge_team_skating_speed_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-skating-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
@@ -559,7 +559,7 @@
 
 ---
 
-### edge_team_skating_speed_top_10_now
+## edge_team_skating_speed_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-skating-speed-top-10/{positions}/{sortBy}/now`
@@ -576,7 +576,7 @@
 
 ---
 
-### edge_team_zone_time_details
+## edge_team_zone_time_details
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-zone-time-details/{teamId}/{season}/{gameType}`
@@ -594,7 +594,7 @@
 
 ---
 
-### edge_team_zone_time_details_now
+## edge_team_zone_time_details_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-zone-time-details/{teamId}/now`
@@ -610,7 +610,7 @@
 
 ---
 
-### edge_team_zone_time_top_10
+## edge_team_zone_time_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-zone-time-top-10/{strength}/{sortBy}/{season}/{gameType}`
@@ -629,7 +629,7 @@
 
 ---
 
-### edge_team_zone_time_top_10_now
+## edge_team_zone_time_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/team-zone-time-top-10/{strength}/{sortBy}/now`
@@ -663,7 +663,7 @@
 
 ---
 
-### roster_current
+## roster_current
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/roster/{team}/current`
@@ -711,7 +711,7 @@
 
 ---
 
-### scoreboard_team_now
+## scoreboard_team_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/scoreboard/{team}/now`
@@ -747,7 +747,7 @@
 
 ---
 
-### player_game_log_now
+## player_game_log_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/player/{playerId}/game-log/now`
@@ -812,7 +812,7 @@
 
 ---
 
-### cat_edge_skater_detail_now
+## cat_edge_skater_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/cat/edge/skater-detail/{playerId}/now`
@@ -828,7 +828,7 @@
 
 ---
 
-### edge_skater_comparison
+## edge_skater_comparison
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-comparison/{playerId}/{season}/{gameType}`
@@ -846,7 +846,7 @@
 
 ---
 
-### edge_skater_comparison_now
+## edge_skater_comparison_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-comparison/{playerId}/now`
@@ -862,7 +862,7 @@
 
 ---
 
-### edge_skater_detail
+## edge_skater_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-detail/{playerId}/{season}/{gameType}`
@@ -880,7 +880,7 @@
 
 ---
 
-### edge_skater_detail_now
+## edge_skater_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-detail/{playerId}/now`
@@ -896,7 +896,7 @@
 
 ---
 
-### edge_skater_distance_top_10
+## edge_skater_distance_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-distance-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
@@ -916,7 +916,7 @@
 
 ---
 
-### edge_skater_distance_top_10_now
+## edge_skater_distance_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-distance-top-10/{positions}/{strength}/{sortBy}/now`
@@ -934,7 +934,7 @@
 
 ---
 
-### edge_skater_landing
+## edge_skater_landing
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-landing/{season}/{gameType}`
@@ -951,7 +951,7 @@
 
 ---
 
-### edge_skater_landing_now
+## edge_skater_landing_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-landing/now`
@@ -964,7 +964,7 @@
 
 ---
 
-### edge_skater_shot_location_detail
+## edge_skater_shot_location_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-shot-location-detail/{playerId}/{season}/{gameType}`
@@ -982,7 +982,7 @@
 
 ---
 
-### edge_skater_shot_location_detail_now
+## edge_skater_shot_location_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-shot-location-detail/{playerId}/now`
@@ -998,7 +998,7 @@
 
 ---
 
-### edge_skater_shot_location_top_10
+## edge_skater_shot_location_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-shot-location-top-10/{position}/{category}/{sortBy}/{season}/{gameType}`
@@ -1018,7 +1018,7 @@
 
 ---
 
-### edge_skater_shot_location_top_10_now
+## edge_skater_shot_location_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-shot-location-top-10/{position}/{category}/{sortBy}/now`
@@ -1036,7 +1036,7 @@
 
 ---
 
-### edge_skater_shot_speed_detail
+## edge_skater_shot_speed_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-shot-speed-detail/{playerId}/{season}/{gameType}`
@@ -1054,7 +1054,7 @@
 
 ---
 
-### edge_skater_shot_speed_detail_now
+## edge_skater_shot_speed_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-shot-speed-detail/{playerId}/now`
@@ -1070,7 +1070,7 @@
 
 ---
 
-### edge_skater_shot_speed_top_10
+## edge_skater_shot_speed_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-shot-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
@@ -1089,7 +1089,7 @@
 
 ---
 
-### edge_skater_shot_speed_top_10_now
+## edge_skater_shot_speed_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-shot-speed-top-10/{positions}/{sortBy}/now`
@@ -1106,7 +1106,7 @@
 
 ---
 
-### edge_skater_skating_distance_detail
+## edge_skater_skating_distance_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-skating-distance-detail/{playerId}/{season}/{gameType}`
@@ -1124,7 +1124,7 @@
 
 ---
 
-### edge_skater_skating_distance_detail_now
+## edge_skater_skating_distance_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-skating-distance-detail/{playerId}/now`
@@ -1140,7 +1140,7 @@
 
 ---
 
-### edge_skater_skating_speed_detail
+## edge_skater_skating_speed_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-skating-speed-detail/{playerId}/{season}/{gameType}`
@@ -1158,7 +1158,7 @@
 
 ---
 
-### edge_skater_skating_speed_detail_now
+## edge_skater_skating_speed_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-skating-speed-detail/{playerId}/now`
@@ -1174,7 +1174,7 @@
 
 ---
 
-### edge_skater_speed_top_10
+## edge_skater_speed_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
@@ -1193,7 +1193,7 @@
 
 ---
 
-### edge_skater_speed_top_10_now
+## edge_skater_speed_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-speed-top-10/{positions}/{sortBy}/now`
@@ -1210,7 +1210,7 @@
 
 ---
 
-### edge_skater_zone_time
+## edge_skater_zone_time
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-zone-time/{playerId}/{season}/{gameType}`
@@ -1228,7 +1228,7 @@
 
 ---
 
-### edge_skater_zone_time_now
+## edge_skater_zone_time_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-zone-time/{playerId}/now`
@@ -1244,7 +1244,7 @@
 
 ---
 
-### edge_skater_zone_time_top_10
+## edge_skater_zone_time_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-zone-time-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
@@ -1264,7 +1264,7 @@
 
 ---
 
-### edge_skater_zone_time_top_10_now
+## edge_skater_zone_time_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/skater-zone-time-top-10/{positions}/{strength}/{sortBy}/now`
@@ -1303,7 +1303,7 @@
 
 ---
 
-### skater_stats_leaders_current
+## skater_stats_leaders_current
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/skater-stats-leaders/current`
@@ -1339,7 +1339,7 @@
 
 ---
 
-### cat_edge_goalie_detail_now
+## cat_edge_goalie_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/cat/edge/goalie-detail/{playerId}/now`
@@ -1355,7 +1355,7 @@
 
 ---
 
-### edge_goalie_5v5_detail
+## edge_goalie_5v5_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-5v5-detail/{playerId}/{season}/{gameType}`
@@ -1373,7 +1373,7 @@
 
 ---
 
-### edge_goalie_5v5_detail_now
+## edge_goalie_5v5_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-5v5-detail/{playerId}/now`
@@ -1389,7 +1389,7 @@
 
 ---
 
-### edge_goalie_5v5_top_10
+## edge_goalie_5v5_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-5v5-top-10/{sortBy}/{season}/{gameType}`
@@ -1407,7 +1407,7 @@
 
 ---
 
-### edge_goalie_5v5_top_10_now
+## edge_goalie_5v5_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-5v5-top-10/{sortBy}/now`
@@ -1423,7 +1423,7 @@
 
 ---
 
-### edge_goalie_comparison
+## edge_goalie_comparison
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-comparison/{playerId}/{season}/{gameType}`
@@ -1441,7 +1441,7 @@
 
 ---
 
-### edge_goalie_comparison_now
+## edge_goalie_comparison_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-comparison/{playerId}/now`
@@ -1457,7 +1457,7 @@
 
 ---
 
-### edge_goalie_detail
+## edge_goalie_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-detail/{playerId}/{season}/{gameType}`
@@ -1475,7 +1475,7 @@
 
 ---
 
-### edge_goalie_detail_now
+## edge_goalie_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-detail/{playerId}/now`
@@ -1491,7 +1491,7 @@
 
 ---
 
-### edge_goalie_edge_save_pctg_top_10
+## edge_goalie_edge_save_pctg_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-edge-save-pctg-top-10/{sortBy}/{season}/{gameType}`
@@ -1509,7 +1509,7 @@
 
 ---
 
-### edge_goalie_edge_save_pctg_top_10_now
+## edge_goalie_edge_save_pctg_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-edge-save-pctg-top-10/{sortBy}/now`
@@ -1525,7 +1525,7 @@
 
 ---
 
-### edge_goalie_landing
+## edge_goalie_landing
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-landing/{season}/{gameType}`
@@ -1542,7 +1542,7 @@
 
 ---
 
-### edge_goalie_landing_now
+## edge_goalie_landing_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-landing/now`
@@ -1555,7 +1555,7 @@
 
 ---
 
-### edge_goalie_save_percentage_detail
+## edge_goalie_save_percentage_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-save-percentage-detail/{playerId}/{season}/{gameType}`
@@ -1573,7 +1573,7 @@
 
 ---
 
-### edge_goalie_save_percentage_detail_now
+## edge_goalie_save_percentage_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-save-percentage-detail/{playerId}/now`
@@ -1589,7 +1589,7 @@
 
 ---
 
-### edge_goalie_shot_location_detail
+## edge_goalie_shot_location_detail
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-shot-location-detail/{playerId}/{season}/{gameType}`
@@ -1607,7 +1607,7 @@
 
 ---
 
-### edge_goalie_shot_location_detail_now
+## edge_goalie_shot_location_detail_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-shot-location-detail/{playerId}/now`
@@ -1623,7 +1623,7 @@
 
 ---
 
-### edge_goalie_shot_location_top_10
+## edge_goalie_shot_location_top_10
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-shot-location-top-10/{category}/{sortBy}/{season}/{gameType}`
@@ -1642,7 +1642,7 @@
 
 ---
 
-### edge_goalie_shot_location_top_10_now
+## edge_goalie_shot_location_top_10_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/edge/goalie-shot-location-top-10/{category}/{sortBy}/now`
@@ -1680,7 +1680,7 @@
 
 ---
 
-### goalie_stats_leaders_current
+## goalie_stats_leaders_current
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/goalie-stats-leaders/current`
@@ -1779,7 +1779,7 @@
 
 ---
 
-### score
+## score
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/score/{date}`
@@ -1795,7 +1795,7 @@
 
 ---
 
-### score_now
+## score_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/score/now`
@@ -1808,7 +1808,7 @@
 
 ---
 
-### scoreboard
+## scoreboard
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/scoreboard/{date}`
@@ -1824,7 +1824,7 @@
 
 ---
 
-### scoreboard_now
+## scoreboard_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/scoreboard/now`
@@ -2008,7 +2008,7 @@
 
 ---
 
-### draft_picks_now
+## draft_picks_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/draft/picks/now`
@@ -2038,7 +2038,7 @@
 
 ---
 
-### draft_rankings_now
+## draft_rankings_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/draft/rankings/now`
@@ -2095,7 +2095,7 @@
 
 ---
 
-### network_tv_schedule_now
+## network_tv_schedule_now
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/network/tv-schedule/now`
