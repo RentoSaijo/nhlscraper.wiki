@@ -1075,6 +1075,38 @@
 
 ---
 
+## wsc_game_story
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/wsc/game-story/{gameId}`
+
+**URL template:** `https://api-web.nhle.com/v1/wsc/game-story/{gameId}`
+
+**Path parameters:**
+|name   |regex |
+|:------|:-----|
+|gameId |\d+   |
+
+**Query parameters (documented):** (none)
+
+---
+
+## wsc_play_by_play
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/wsc/play-by-play/{gameId}`
+
+**URL template:** `https://api-web.nhle.com/v1/wsc/play-by-play/{gameId}`
+
+**Path parameters:**
+|name   |regex |
+|:------|:-----|
+|gameId |\d+   |
+
+**Query parameters (documented):** (none)
+
+---
+
 # Playoff
 
 ## meta_playoff_series
