@@ -1,582 +1,3 @@
-# Goalie
-## cat_edge_goalie_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/cat/edge/goalie-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/cat/edge/goalie-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_goalie_5v5_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/goalie-5v5-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/goalie-5v5-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_goalie_5v5_top_10
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/goalie-5v5-top-10/{sortBy}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/goalie-5v5-top-10/{sortBy}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|sortBy   |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_goalie_comparison
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/goalie-comparison/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/goalie-comparison/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_goalie_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/goalie-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/goalie-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_goalie_edge_save_pctg_top_10
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/goalie-edge-save-pctg-top-10/{sortBy}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/goalie-edge-save-pctg-top-10/{sortBy}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|sortBy   |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_goalie_landing
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/goalie-landing/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/goalie-landing/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex |
-|:--------|:-----|
-|season   |NA    |
-|gameType |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_goalie_save_percentage_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/goalie-save-percentage-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/goalie-save-percentage-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_goalie_shot_location_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/goalie-shot-location-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/goalie-shot-location-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_goalie_shot_location_top_10
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/goalie-shot-location-top-10/{category}/{sortBy}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/goalie-shot-location-top-10/{category}/{sortBy}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|category |NA         |
-|sortBy   |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## goalie_stats_leaders
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/goalie-stats-leaders/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/goalie-stats-leaders/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):**
-|name       |type   |
-|:----------|:------|
-|categories |string |
-|limit      |int    |
-
----
-
-# Skater
-
-## cat_edge_skater_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/cat/edge/skater-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/cat/edge/skater-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_comparison
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-comparison/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-comparison/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex |
-|:--------|:-----|
-|playerId |NA    |
-|season   |NA    |
-|gameType |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_distance_top_10
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-distance-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-distance-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
-
-**Path parameters:**
-|name      |regex      |
-|:---------|:----------|
-|positions |NA         |
-|strength  |NA         |
-|sortBy    |NA         |
-|season    |[0-9]{8}   |
-|gameType  |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_landing
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-landing/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-landing/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex |
-|:--------|:-----|
-|season   |NA    |
-|gameType |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_shot_location_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-shot-location-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-shot-location-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_shot_location_top_10
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-shot-location-top-10/{position}/{category}/{sortBy}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-shot-location-top-10/{position}/{category}/{sortBy}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|position |NA         |
-|category |NA         |
-|sortBy   |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_shot_speed_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-shot-speed-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-shot-speed-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_shot_speed_top_10
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-shot-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-shot-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
-
-**Path parameters:**
-|name      |regex      |
-|:---------|:----------|
-|positions |NA         |
-|sortBy    |NA         |
-|season    |[0-9]{8}   |
-|gameType  |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_skating_distance_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-skating-distance-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-skating-distance-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_skating_speed_detail
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-skating-speed-detail/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-skating-speed-detail/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_speed_top_10
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
-
-**Path parameters:**
-|name      |regex      |
-|:---------|:----------|
-|positions |NA         |
-|sortBy    |NA         |
-|season    |[0-9]{8}   |
-|gameType  |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_zone_time
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-zone-time/{playerId}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-zone-time/{playerId}/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## edge_skater_zone_time_top_10
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/edge/skater-zone-time-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/edge/skater-zone-time-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
-
-**Path parameters:**
-|name      |regex      |
-|:---------|:----------|
-|positions |NA         |
-|strength  |NA         |
-|sortBy    |NA         |
-|season    |[0-9]{8}   |
-|gameType  |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## skater_stats_leaders
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/skater-stats-leaders/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/skater-stats-leaders/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):**
-|name       |type   |
-|:----------|:------|
-|categories |string |
-|limit      |int    |
-
----
-
-# Other
-
-## location
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/location`
-
-**URL template:** `https://api-web.nhle.com/v1/location`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-## network_tv_schedule
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/network/tv-schedule/{date}`
-
-**URL template:** `https://api-web.nhle.com/v1/network/tv-schedule/{date}`
-
-**Path parameters:**
-|name |regex                      |
-|:----|:--------------------------|
-|date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## partner_game_now
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/partner-game/{countryCode}/now`
-
-**URL template:** `https://api-web.nhle.com/v1/partner-game/{countryCode}/now`
-
-**Path parameters:**
-|name        |regex |
-|:-----------|:-----|
-|countryCode |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-## postal_lookup
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/postal-lookup/{postalCode}`
-
-**URL template:** `https://api-web.nhle.com/v1/postal-lookup/{postalCode}`
-
-**Path parameters:**
-|name       |regex |
-|:----------|:-----|
-|postalCode |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-## smartlinks
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/smartlinks`
-
-**URL template:** `https://api-web.nhle.com/v1/smartlinks`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):**
-|name   |type   |
-|:------|:------|
-|handle |string |
-
----
-
-## where_to_watch
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/where-to-watch`
-
-**URL template:** `https://api-web.nhle.com/v1/where-to-watch`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):**
-|name    |type   |
-|:-------|:------|
-|include |string |
-
----
-
 # League
 
 ## schedule
@@ -992,6 +413,633 @@
 
 ---
 
+# Player
+
+## player_game_log
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/player/{playerId}/game-log/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/player/{playerId}/game-log/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## player_landing
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/player/{playerId}/landing`
+
+**URL template:** `https://api-web.nhle.com/v1/player/{playerId}/landing`
+
+**Path parameters:**
+|name     |regex |
+|:--------|:-----|
+|playerId |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## player_spotlight
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/player-spotlight`
+
+**URL template:** `https://api-web.nhle.com/v1/player-spotlight`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):** (none)
+
+---
+
+# Skater
+
+## cat_edge_skater_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/cat/edge/skater-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/cat/edge/skater-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_comparison
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-comparison/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-comparison/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex |
+|:--------|:-----|
+|playerId |NA    |
+|season   |NA    |
+|gameType |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_distance_top_10
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-distance-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-distance-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
+
+**Path parameters:**
+|name      |regex      |
+|:---------|:----------|
+|positions |NA         |
+|strength  |NA         |
+|sortBy    |NA         |
+|season    |[0-9]{8}   |
+|gameType  |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_landing
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-landing/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-landing/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex |
+|:--------|:-----|
+|season   |NA    |
+|gameType |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_shot_location_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-shot-location-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-shot-location-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_shot_location_top_10
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-shot-location-top-10/{position}/{category}/{sortBy}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-shot-location-top-10/{position}/{category}/{sortBy}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|position |NA         |
+|category |NA         |
+|sortBy   |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_shot_speed_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-shot-speed-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-shot-speed-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_shot_speed_top_10
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-shot-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-shot-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
+
+**Path parameters:**
+|name      |regex      |
+|:---------|:----------|
+|positions |NA         |
+|sortBy    |NA         |
+|season    |[0-9]{8}   |
+|gameType  |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_skating_distance_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-skating-distance-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-skating-distance-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_skating_speed_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-skating-speed-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-skating-speed-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_speed_top_10
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-speed-top-10/{positions}/{sortBy}/{season}/{gameType}`
+
+**Path parameters:**
+|name      |regex      |
+|:---------|:----------|
+|positions |NA         |
+|sortBy    |NA         |
+|season    |[0-9]{8}   |
+|gameType  |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_zone_time
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-zone-time/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-zone-time/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_skater_zone_time_top_10
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/skater-zone-time-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/skater-zone-time-top-10/{positions}/{strength}/{sortBy}/{season}/{gameType}`
+
+**Path parameters:**
+|name      |regex      |
+|:---------|:----------|
+|positions |NA         |
+|strength  |NA         |
+|sortBy    |NA         |
+|season    |[0-9]{8}   |
+|gameType  |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## skater_stats_leaders
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/skater-stats-leaders/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/skater-stats-leaders/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):**
+|name       |type   |
+|:----------|:------|
+|categories |string |
+|limit      |int    |
+
+---
+
+# Goalie
+## cat_edge_goalie_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/cat/edge/goalie-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/cat/edge/goalie-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_goalie_5v5_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/goalie-5v5-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/goalie-5v5-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_goalie_5v5_top_10
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/goalie-5v5-top-10/{sortBy}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/goalie-5v5-top-10/{sortBy}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|sortBy   |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_goalie_comparison
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/goalie-comparison/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/goalie-comparison/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_goalie_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/goalie-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/goalie-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_goalie_edge_save_pctg_top_10
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/goalie-edge-save-pctg-top-10/{sortBy}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/goalie-edge-save-pctg-top-10/{sortBy}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|sortBy   |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_goalie_landing
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/goalie-landing/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/goalie-landing/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex |
+|:--------|:-----|
+|season   |NA    |
+|gameType |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_goalie_save_percentage_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/goalie-save-percentage-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/goalie-save-percentage-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_goalie_shot_location_detail
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/goalie-shot-location-detail/{playerId}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/goalie-shot-location-detail/{playerId}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|playerId |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## edge_goalie_shot_location_top_10
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/edge/goalie-shot-location-top-10/{category}/{sortBy}/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/edge/goalie-shot-location-top-10/{category}/{sortBy}/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|category |NA         |
+|sortBy   |NA         |
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## goalie_stats_leaders
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/goalie-stats-leaders/{season}/{gameType}`
+
+**URL template:** `https://api-web.nhle.com/v1/goalie-stats-leaders/{season}/{gameType}`
+
+**Path parameters:**
+|name     |regex      |
+|:--------|:----------|
+|season   |[0-9]{8}   |
+|gameType |[0-9]{1,2} |
+
+**Query parameters (documented):**
+|name       |type   |
+|:----------|:------|
+|categories |string |
+|limit      |int    |
+
+---
+
+# Other
+
+## location
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/location`
+
+**URL template:** `https://api-web.nhle.com/v1/location`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):** (none)
+
+---
+
+## network_tv_schedule
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/network/tv-schedule/{date}`
+
+**URL template:** `https://api-web.nhle.com/v1/network/tv-schedule/{date}`
+
+**Path parameters:**
+|name |regex                      |
+|:----|:--------------------------|
+|date |[0-9]{4}-[0-9]{2}-[0-9]{2} |
+
+**Query parameters (documented):** (none)
+
+---
+
+## partner_game_now
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/partner-game/{countryCode}/now`
+
+**URL template:** `https://api-web.nhle.com/v1/partner-game/{countryCode}/now`
+
+**Path parameters:**
+|name        |regex |
+|:-----------|:-----|
+|countryCode |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## postal_lookup
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/postal-lookup/{postalCode}`
+
+**URL template:** `https://api-web.nhle.com/v1/postal-lookup/{postalCode}`
+
+**Path parameters:**
+|name       |regex |
+|:----------|:-----|
+|postalCode |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
+## smartlinks
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/smartlinks`
+
+**URL template:** `https://api-web.nhle.com/v1/smartlinks`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):**
+|name   |type   |
+|:------|:------|
+|handle |string |
+
+---
+
+## where_to_watch
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/where-to-watch`
+
+**URL template:** `https://api-web.nhle.com/v1/where-to-watch`
+
+**Path parameters:** (none)
+
+**Query parameters (documented):**
+|name    |type   |
+|:-------|:------|
+|include |string |
+
+---
 
 # Draft
 
@@ -1267,55 +1315,6 @@
 |:------------|:--------|
 |season       |[0-9]{8} |
 |seriesLetter |\w       |
-
-**Query parameters (documented):** (none)
-
----
-
-# Player
-
-## player_game_log
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/player/{playerId}/game-log/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/player/{playerId}/game-log/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|playerId |NA         |
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):** (none)
-
----
-
-## player_landing
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/player/{playerId}/landing`
-
-**URL template:** `https://api-web.nhle.com/v1/player/{playerId}/landing`
-
-**Path parameters:**
-|name     |regex |
-|:--------|:-----|
-|playerId |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-## player_spotlight
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/player-spotlight`
-
-**URL template:** `https://api-web.nhle.com/v1/player-spotlight`
-
-**Path parameters:** (none)
 
 **Query parameters (documented):** (none)
 
