@@ -11,27 +11,6 @@
 
 ---
 
-### skater_stats_leaders
-**Base URL:** `https://api-web.nhle.com/`
-
-**Path template:** `v1/skater-stats-leaders/{season}/{gameType}`
-
-**URL template:** `https://api-web.nhle.com/v1/skater-stats-leaders/{season}/{gameType}`
-
-**Path parameters:**
-|name     |regex      |
-|:--------|:----------|
-|season   |[0-9]{8}   |
-|gameType |[0-9]{1,2} |
-
-**Query parameters (documented):**
-|name       |type   |
-|:----------|:------|
-|categories |string |
-|limit      |int    |
-
----
-
 ### smartlinks
 **Base URL:** `https://api-web.nhle.com/`
 
