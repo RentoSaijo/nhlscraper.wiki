@@ -1043,7 +1043,7 @@
 
 ---
 
-### score
+## score
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/score/{date}`
@@ -1059,7 +1059,7 @@
 
 ---
 
-### scoreboard
+## scoreboard
 **Base URL:** `https://api-web.nhle.com/`
 
 **Path template:** `v1/scoreboard/{date}`
