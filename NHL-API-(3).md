@@ -1,3 +1,4 @@
+* Note that these are not perfectly sorted yet.
 # League
 
 ## all_star_coach_career_stats
