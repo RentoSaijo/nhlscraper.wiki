@@ -1869,6 +1869,22 @@
 
 ---
 
+## partner_game_now
+**Base URL:** `https://api-web.nhle.com/`
+
+**Path template:** `v1/partner-game/{countryCode}/now`
+
+**URL template:** `https://api-web.nhle.com/v1/partner-game/{countryCode}/now`
+
+**Path parameters:**
+|name        |regex |
+|:-----------|:-----|
+|countryCode |NA    |
+
+**Query parameters (documented):** (none)
+
+---
+
 # Event
 
 ## ppt_replay
