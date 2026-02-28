@@ -1,392 +1,290 @@
 # League
 
 ## db_season
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/season`
 
-**Path template:** `{lang}/season`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/season`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 # Franchise
 
 ## db_franchise
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/franchise`
 
-**Path template:** `{lang}/franchise`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/franchise`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 # Team
 
 ## db_team
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/team`
 
-**Path template:** `{lang}/team`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/team`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 ## db_team_id
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/team/id/{id}`
 
-**Path template:** `{lang}/team/id/{id}`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/team/id/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-|id   |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
+| id   | NA    |
 
 ---
 
 ## db_team_report
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/team/{report}`
 
-**Path template:** `{lang}/team/{report}`
+**Path Parameters**
+| Name   | Regex |
+|:-------|:------|
+| lang   | NA    |
+| report | NA    |
 
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/team/{report}`
-
-**Path parameters:**
-|name   |regex |
-|:------|:-----|
-|lang   |NA    |
-|report |NA    |
-
-**Query parameters (documented):**
-|name           |type    |
-|:--------------|:-------|
-|isAggregate    |boolean |
-|isGame         |boolean |
-|factCayenneExp |string  |
-|include        |string  |
-|exclude        |string  |
-|cayenneExp     |string  |
-|sort           |string  |
-|dir            |string  |
-|start          |int     |
-|limit          |int     |
+**Query Parameters**
+| Name           | Type    |
+|:---------------|:--------|
+| isAggregate    | boolean |
+| isGame         | boolean |
+| factCayenneExp | string  |
+| include        | string  |
+| exclude        | string  |
+| cayenneExp     | string  |
+| sort           | string  |
+| dir            | string  |
+| start          | int     |
+| limit          | int     |
 
 ---
 
 # Player
 
 ## db_players
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/players`
 
-**Path template:** `{lang}/players`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/players`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 # Skater
 
 ## db_skater
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/skater/{report}`
 
-**Path template:** `{lang}/skater/{report}`
+**Path Parameters**
+| Name   | Regex |
+|:-------|:------|
+| lang   | NA    |
+| report | NA    |
 
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/skater/{report}`
-
-**Path parameters:**
-|name   |regex |
-|:------|:-----|
-|lang   |NA    |
-|report |NA    |
-
-**Query parameters (documented):**
-|name           |type    |
-|:--------------|:-------|
-|isAggregate    |boolean |
-|isGame         |boolean |
-|factCayenneExp |string  |
-|include        |string  |
-|exclude        |string  |
-|cayenneExp     |string  |
-|sort           |string  |
-|dir            |string  |
-|start          |int     |
-|limit          |int     |
+**Query Parameters**
+| Name           | Type    |
+|:---------------|:--------|
+| isAggregate    | boolean |
+| isGame         | boolean |
+| factCayenneExp | string  |
+| include        | string  |
+| exclude        | string  |
+| cayenneExp     | string  |
+| sort           | string  |
+| dir            | string  |
+| start          | int     |
+| limit          | int     |
 
 ---
 
 ## db_leaders_skaters
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/leaders/skaters/{attribute}`
 
-**Path template:** `{lang}/leaders/skaters/{attribute}`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/leaders/skaters/{attribute}`
-
-**Path parameters:**
-|name      |regex |
-|:---------|:-----|
-|lang      |NA    |
-|attribute |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name      | Regex |
+|:----------|:------|
+| lang      | NA    |
+| attribute | NA    |
 
 ---
 
 ## db_milestones_skaters
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/milestones/skaters`
 
-**Path template:** `{lang}/milestones/skaters`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/milestones/skaters`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 # Goalie
 
 ## db_goalie
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/goalie/{report}`
 
-**Path template:** `{lang}/goalie/{report}`
+**Path Parameters**
+| Name   | Regex |
+|:-------|:------|
+| lang   | NA    |
+| report | NA    |
 
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/goalie/{report}`
-
-**Path parameters:**
-|name   |regex |
-|:------|:-----|
-|lang   |NA    |
-|report |NA    |
-
-**Query parameters (documented):**
-|name           |type    |
-|:--------------|:-------|
-|isAggregate    |boolean |
-|isGame         |boolean |
-|factCayenneExp |string  |
-|include        |string  |
-|exclude        |string  |
-|cayenneExp     |string  |
-|sort           |string  |
-|dir            |string  |
-|start          |int     |
-|limit          |int     |
+**Query Parameters**
+| Name           | Type    |
+|:---------------|:--------|
+| isAggregate    | boolean |
+| isGame         | boolean |
+| factCayenneExp | string  |
+| include        | string  |
+| exclude        | string  |
+| cayenneExp     | string  |
+| sort           | string  |
+| dir            | string  |
+| start          | int     |
+| limit          | int     |
 
 ---
 
 ## db_leaders_goalies
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/leaders/goalies/{attribute}`
 
-**Path template:** `{lang}/leaders/goalies/{attribute}`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/leaders/goalies/{attribute}`
-
-**Path parameters:**
-|name      |regex |
-|:---------|:-----|
-|lang      |NA    |
-|attribute |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name      | Regex |
+|:----------|:------|
+| lang      | NA    |
+| attribute | NA    |
 
 ---
 
 ## db_milestones_goalies
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/milestones/goalies`
 
-**Path template:** `{lang}/milestones/goalies`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/milestones/goalies`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 # Game
 
 ## db_game
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/game`
 
-**Path template:** `{lang}/game`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/game`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 ## db_shiftcharts
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/shiftcharts`
 
-**Path template:** `{lang}/shiftcharts`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/shiftcharts`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 # Draft
 
 ## db_draft
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/draft`
 
-**Path template:** `{lang}/draft`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/draft`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 # Other
+
 ## db_componentSeason
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/componentSeason`
 
-**Path template:** `{lang}/componentSeason`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/componentSeason`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 ## db_config
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/config`
 
-**Path template:** `{lang}/config`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/config`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 ## db_content_module
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/content/module/{templateKey}`
 
-**Path template:** `{lang}/content/module/{templateKey}`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/content/module/{templateKey}`
-
-**Path parameters:**
-|name        |regex |
-|:-----------|:-----|
-|lang        |NA    |
-|templateKey |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name        | Regex |
+|:------------|:------|
+| lang        | NA    |
+| templateKey | NA    |
 
 ---
 
 ## db_country
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/country`
 
-**Path template:** `{lang}/country`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/country`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 ## db_glossary
-**Base URL:** `https://api.nhle.com/stats/rest/`
+**URL Template**
+`https://api.nhle.com/stats/rest/{lang}/glossary`
 
-**Path template:** `{lang}/glossary`
-
-**URL template:** `https://api.nhle.com/stats/rest/{lang}/glossary`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|lang |NA    |
-
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| lang | NA    |
 
 ---
 
 ## db_ping
-**Base URL:** `https://api.nhle.com/stats/rest/`
-
-**Path template:** `ping`
-
-**URL template:** `https://api.nhle.com/stats/rest/ping`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
+**URL Template**
+`https://api.nhle.com/stats/rest/ping`
