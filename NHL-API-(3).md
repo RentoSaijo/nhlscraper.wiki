@@ -1,5863 +1,2799 @@
 ***
 
-## `records.nhl.com/site/api`
+# League
 
-### all_star_coach_career_stats
-**Base URL:** `https://records.nhl.com/site/api/`
+## all_star_coach_career_stats
+**URL Template**
+`https://records.nhl.com/site/api/all-star-coach-career-stats`
 
-**Path template:** `all-star-coach-career-stats`
-
-**URL template:** `https://records.nhl.com/site/api/all-star-coach-career-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_star_goaltender_career_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all-star-goaltender-career-stats`
-
-**URL template:** `https://records.nhl.com/site/api/all-star-goaltender-career-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_star_goaltender_game_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all-star-goaltender-game-stats`
-
-**URL template:** `https://records.nhl.com/site/api/all-star-goaltender-game-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_star_goaltender_period_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all-star-goaltender-period-stats`
-
-**URL template:** `https://records.nhl.com/site/api/all-star-goaltender-period-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_star_skater_career_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all-star-skater-career-stats`
-
-**URL template:** `https://records.nhl.com/site/api/all-star-skater-career-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_star_skater_game_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all-star-skater-game-stats`
-
-**URL template:** `https://records.nhl.com/site/api/all-star-skater-game-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_star_skater_period_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all-star-skater-period-stats`
-
-**URL template:** `https://records.nhl.com/site/api/all-star-skater-period-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_star_team_game_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all-star-team-game-stats`
-
-**URL template:** `https://records.nhl.com/site/api/all-star-team-game-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_star_team_period_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all-star-team-period-stats`
-
-**URL template:** `https://records.nhl.com/site/api/all-star-team-period-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_star_team_position_leaders
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all_star_team_position_leaders`
-
-**URL template:** `https://records.nhl.com/site/api/all_star_team_position_leaders`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### all_time_record_vs_franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `all-time-record-vs-franchise`
-
-**URL template:** `https://records.nhl.com/site/api/all-time-record-vs-franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### attendance
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `attendance`
-
-**URL template:** `https://records.nhl.com/site/api/attendance`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### award_details
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `award-details`
-
-**URL template:** `https://records.nhl.com/site/api/award-details`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### award_details_franchiseId
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `award-details/{franchiseId}`
-
-**URL template:** `https://records.nhl.com/site/api/award-details/{franchiseId}`
-
-**Path parameters:**
-|name        |regex |
-|:-----------|:-----|
-|franchiseId |NA    |
-
-**Query parameters (documented):**
-|name             |type |
-|:----------------|:----|
-|trophyCategoryId |int  |
-
----
-
-### award_details_trophy_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `award-details/trophy/{trophyId}/season/{seasonId}`
-
-**URL template:** `https://records.nhl.com/site/api/award-details/trophy/{trophyId}/season/{seasonId}`
-
-**Path parameters:**
-|name     |regex |
-|:--------|:-----|
-|trophyId |NA    |
-|seasonId |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### away_team_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `away-team-record`
-
-**URL template:** `https://records.nhl.com/site/api/away-team-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach`
-
-**URL template:** `https://records.nhl.com/site/api/coach`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_career_records
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-career-records`
-
-**URL template:** `https://records.nhl.com/site/api/coach-career-records`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_career_records_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-career-records/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/coach-career-records/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_career_records_regular_plus_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-career-records-regular-plus-playoffs`
-
-**URL template:** `https://records.nhl.com/site/api/coach-career-records-regular-plus-playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_100_playoff_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-100-playoff-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-100-playoff-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_100_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-100-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-100-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_1000_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-1000-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-1000-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_150_playoff_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-150-playoff-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-150-playoff-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_200_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-200-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-200-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_300_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-300-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-300-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_400_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-400-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-400-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_50_playoff_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-50-playoff-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-50-playoff-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_500_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-500-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-500-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_600_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-600-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-600-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_700_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-700-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-700-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_800_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-800-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-800-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_fewest_games_to_900_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-fewest-games-to-900-wins`
-
-**URL template:** `https://records.nhl.com/site/api/coach-fewest-games-to-900-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_first_game
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-first-game`
-
-**URL template:** `https://records.nhl.com/site/api/coach-first-game`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_first_series_win
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-first-series-win`
-
-**URL template:** `https://records.nhl.com/site/api/coach-first-series-win`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_first_stanley_cup_win
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-first-stanley-cup-win`
-
-**URL template:** `https://records.nhl.com/site/api/coach-first-stanley-cup-win`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_first_win
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-first-win`
-
-**URL template:** `https://records.nhl.com/site/api/coach-first-win`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_franchise_records
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-franchise-records`
-
-**URL template:** `https://records.nhl.com/site/api/coach-franchise-records`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_franchise_records_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-franchise-records/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/coach-franchise-records/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_franchise_records_regular_plus_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-franchise-records-regular-plus-playoffs`
-
-**URL template:** `https://records.nhl.com/site/api/coach-franchise-records-regular-plus-playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_franchise_season_records
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-franchise-season-records`
-
-**URL template:** `https://records.nhl.com/site/api/coach-franchise-season-records`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_franchise_season_records_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-franchise-season-records/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/coach-franchise-season-records/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_game_seven_career
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-game-seven-career`
-
-**URL template:** `https://records.nhl.com/site/api/coach-game-seven-career`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_game_seven_franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-game-seven-franchise`
-
-**URL template:** `https://records.nhl.com/site/api/coach-game-seven-franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_game_seven_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-game-seven-streak`
-
-**URL template:** `https://records.nhl.com/site/api/coach-game-seven-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/coach/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_100_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-100-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-100-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_100_playoff_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-100-playoff-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-100-playoff-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_1000_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-1000-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-1000-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_150_playoff_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-150-playoff-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-150-playoff-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_200_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-200-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-200-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_200_playoff_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-200-playoff-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-200-playoff-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_300_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-300-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-300-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_400_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-400-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-400-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_50_playoff_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-50-playoff-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-50-playoff-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_500_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-500-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-500-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_600_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-600-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-600-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_700_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-700-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-700-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_800_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-800-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-800-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_most_wins_900_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-most-wins-900-games`
-
-**URL template:** `https://records.nhl.com/site/api/coach-most-wins-900-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_playoff_series_totals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-playoff-series-totals`
-
-**URL template:** `https://records.nhl.com/site/api/coach-playoff-series-totals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_playoff_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-playoff-streak`
-
-**URL template:** `https://records.nhl.com/site/api/coach-playoff-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_stanley_cup_consecutive_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-stanley-cup-consecutive-streak`
-
-**URL template:** `https://records.nhl.com/site/api/coach-stanley-cup-consecutive-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_stanley_cup_final_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-stanley-cup-final-streak`
-
-**URL template:** `https://records.nhl.com/site/api/coach-stanley-cup-final-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### coach_stanley_cup_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `coach-stanley-cup-streak`
-
-**URL template:** `https://records.nhl.com/site/api/coach-stanley-cup-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### combine
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `combine`
-
-**URL template:** `https://records.nhl.com/site/api/combine`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### comeback_franchise_three_goal_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `comeback-franchise-three-goal-games`
-
-**URL template:** `https://records.nhl.com/site/api/comeback-franchise-three-goal-games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### comeback_franchise_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `comeback-franchise-wins`
-
-**URL template:** `https://records.nhl.com/site/api/comeback-franchise-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### comeback_league_wins
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `comeback-league-wins`
-
-**URL template:** `https://records.nhl.com/site/api/comeback-league-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### component_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `component-season`
-
-**URL template:** `https://records.nhl.com/site/api/component-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### consecutive_100_point_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `consecutive-100-point-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/consecutive-100-point-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### consecutive_20_goal_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `consecutive-20-goal-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/consecutive-20-goal-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### consecutive_30_goal_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `consecutive-30-goal-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/consecutive-30-goal-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### consecutive_30_win_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `consecutive-30-win-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/consecutive-30-win-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### consecutive_40_goal_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `consecutive-40-goal-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/consecutive-40-goal-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### consecutive_40_win_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `consecutive-40-win-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/consecutive-40-win-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### consecutive_50_goal_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `consecutive-50-goal-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/consecutive-50-goal-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### consecutive_60_goal_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `consecutive-60-goal-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/consecutive-60-goal-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### content_module_
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `{franchiseTricode}/content/module/{templateKey}`
-
-**URL template:** `https://records.nhl.com/site/api/{franchiseTricode}/content/module/{templateKey}`
-
-**Path parameters:**
-|name             |regex |
-|:----------------|:-----|
-|franchiseTricode |NA    |
-|templateKey      |NA    |
-
-**Query parameters (documented):**
-|name       |type   |
-|:----------|:------|
-|cayenneExp |string |
-
----
-
-### content_module_by_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `content-module-by-season/{templateKey}/{seasonId}`
-
-**URL template:** `https://records.nhl.com/site/api/content-module-by-season/{templateKey}/{seasonId}`
-
-**Path parameters:**
-|name        |regex |
-|:-----------|:-----|
-|templateKey |NA    |
-|seasonId    |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### draft
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft`
-
-**URL template:** `https://records.nhl.com/site/api/draft`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### draft_amateurTeams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft/amateurTeams`
-
-**URL template:** `https://records.nhl.com/site/api/draft/amateurTeams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):**
-|name      |type |
-|:---------|:----|
-|draftYear |int  |
-
----
-
-### draft_byTeam
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft/byTeam/{teamId}`
-
-**URL template:** `https://records.nhl.com/site/api/draft/byTeam/{teamId}`
-
-**Path parameters:**
-|name   |regex |
-|:------|:-----|
-|teamId |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### draft_countries
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft/countries`
-
-**URL template:** `https://records.nhl.com/site/api/draft/countries`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):**
-|name      |type |
-|:---------|:----|
-|draftYear |int  |
-
----
-
-### draft_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/draft/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### draft_lottery_odds
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft-lottery-odds`
-
-**URL template:** `https://records.nhl.com/site/api/draft-lottery-odds`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### draft_lottery_odds_all_time
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft-lottery-odds-all-time`
-
-**URL template:** `https://records.nhl.com/site/api/draft-lottery-odds-all-time`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### draft_lottery_picks
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft-lottery-picks`
-
-**URL template:** `https://records.nhl.com/site/api/draft-lottery-picks`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### draft_master
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft-master`
-
-**URL template:** `https://records.nhl.com/site/api/draft-master`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### draft_prospect
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft-prospect`
-
-**URL template:** `https://records.nhl.com/site/api/draft-prospect`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### draft_prospect_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft-prospect/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/draft-prospect/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### draft_roundNumbers
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft/roundNumbers`
-
-**URL template:** `https://records.nhl.com/site/api/draft/roundNumbers`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):**
-|name      |type |
-|:---------|:----|
-|draftYear |int  |
-
----
-
-### draft_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `draft/teams`
-
-**URL template:** `https://records.nhl.com/site/api/draft/teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):**
-|name      |type |
-|:---------|:----|
-|startYear |int  |
-|endYear   |int  |
-
----
-
-### expansion_draft_picks
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `expansion-draft-picks`
-
-**URL template:** `https://records.nhl.com/site/api/expansion-draft-picks`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### expansion_draft_rules
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `expansion-draft-rules`
-
-**URL template:** `https://records.nhl.com/site/api/expansion-draft-rules`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_2_goals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-2-goals`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-2-goals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_2_goals_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-2-goals-both-teams`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-2-goals-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_2_goals_from_period_start_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-2-goals-from-period-start-both-teams`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-2-goals-from-period-start-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_2_goals_from_period_start_one_skater
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-2-goals-from-period-start-one-skater`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-2-goals-from-period-start-one-skater`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_2_goals_from_period_start_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-2-goals-from-period-start-one-team`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-2-goals-from-period-start-one-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_2_goals_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-2-goals-one-team`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-2-goals-one-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_3_assists
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-3-assists`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-3-assists`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_3_goals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-3-goals`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-3-goals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_3_goals_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-3-goals-both-teams`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-3-goals-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_3_goals_from_period_start_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-3-goals-from-period-start-both-teams`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-3-goals-from-period-start-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_3_goals_from_period_start_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-3-goals-from-period-start-one-team`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-3-goals-from-period-start-one-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_3_goals_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-3-goals-one-team`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-3-goals-one-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_4_goals_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-4-goals-both-teams`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-4-goals-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_4_goals_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-4-goals-one-team`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-4-goals-one-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_5_goals_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-5-goals-both-teams`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-5-goals-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_5_goals_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-5-goals-one-team`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-5-goals-one-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_6_goals_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-6-goals-both-teams`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-6-goals-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### fastest_goals_start_of_period
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `fastest-goals-start-of-period`
-
-**URL template:** `https://records.nhl.com/site/api/fastest-goals-start-of-period`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise`
-
-**URL template:** `https://records.nhl.com/site/api/franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_all_time_game_7_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-all-time-game-7-record`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-all-time-game-7-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_all_time_overtime_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-all-time-overtime-record`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-all-time-overtime-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_detail
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-detail`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-detail`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_home_point_streak_vs_franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-home-point-streak-vs-franchise`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-home-point-streak-vs-franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_home_win_streak_vs_franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-home-win-streak-vs-franchise`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-home-win-streak-vs-franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_playoff_appearances
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-playoff-appearances`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-playoff-appearances`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_playoff_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-playoff-streak`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-playoff-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_point_streak_vs_franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-point-streak-vs-franchise`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-point-streak-vs-franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_road_point_streak_vs_franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-road-point-streak-vs-franchise`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-road-point-streak-vs-franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_road_win_streak_vs_franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-road-win-streak-vs-franchise`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-road-win-streak-vs-franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_season_opener_standings
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-season-opener-standings`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-season-opener-standings`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_season_results
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-season-results`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-season-results`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_stanley_cup_final_appearance_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-stanley-cup-final-appearance-streak`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-stanley-cup-final-appearance-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_stanley_cup_final_win_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-stanley-cup-final-win-streak`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-stanley-cup-final-win-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_team_totals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-team-totals`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-team-totals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_totals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-totals`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-totals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### franchise_win_streak_vs_franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `franchise-win-streak-vs-franchise`
-
-**URL template:** `https://records.nhl.com/site/api/franchise-win-streak-vs-franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### game_winning_goals_stanley_cup
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `game-winning-goals-stanley-cup`
-
-**URL template:** `https://records.nhl.com/site/api/game-winning-goals-stanley-cup`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### games_played_active_streak_skaters
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `games-played-active-streak-skaters`
-
-**URL template:** `https://records.nhl.com/site/api/games-played-active-streak-skaters`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### games_played_streak_goalies
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `games-played-streak-goalies`
-
-**URL template:** `https://records.nhl.com/site/api/games-played-streak-goalies`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### games_played_streak_skaters
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `games-played-streak-skaters`
-
-**URL template:** `https://records.nhl.com/site/api/games-played-streak-skaters`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### games_shutout_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `games-shutout-streak`
-
-**URL template:** `https://records.nhl.com/site/api/games-shutout-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### general_manager
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `general-manager`
-
-**URL template:** `https://records.nhl.com/site/api/general-manager`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### general_manager_career_records
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `general-manager-career-records`
-
-**URL template:** `https://records.nhl.com/site/api/general-manager-career-records`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### general_manager_career_records_regular_plus_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `general-manager-career-records-regular-plus-playoffs`
-
-**URL template:** `https://records.nhl.com/site/api/general-manager-career-records-regular-plus-playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### general_manager_franchise_records
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `general-manager-franchise-records`
-
-**URL template:** `https://records.nhl.com/site/api/general-manager-franchise-records`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### general_manager_franchise_records_regular_plus_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `general-manager-franchise-records-regular-plus-playoffs`
-
-**URL template:** `https://records.nhl.com/site/api/general-manager-franchise-records-regular-plus-playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### general_manager_franchise_season_records
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `general-manager-franchise-season-records`
-
-**URL template:** `https://records.nhl.com/site/api/general-manager-franchise-season-records`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### general_manager_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `general-manager/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/general-manager/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### general_manager_playoff_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `general-manager-playoff-streak`
-
-**URL template:** `https://records.nhl.com/site/api/general-manager-playoff-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### general_manager_stanley_cup_final_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `general-manager-stanley-cup-final-streak`
-
-**URL template:** `https://records.nhl.com/site/api/general-manager-stanley-cup-final-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_career_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-career-scoring`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-career-scoring`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_career_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-career-stats`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-career-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_career_stats_incl_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie_career_stats_incl_playoffs`
-
-**URL template:** `https://records.nhl.com/site/api/goalie_career_stats_incl_playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_career_totals_by_franchise
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-career-totals-by-franchise`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-career-totals-by-franchise`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_game_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-game-scoring`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-game-scoring`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_game_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-game-stats`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-game-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_home_point_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-home-point-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-home-point-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_home_win_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-home-win-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-home-win-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_outdoor_totals_career
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-outdoor-totals-career`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-outdoor-totals-career`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_outdoor_totals_game
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-outdoor-totals-game`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-outdoor-totals-game`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_outdoor_totals_period
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-outdoor-totals-period`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-outdoor-totals-period`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_clinching_game
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-clinching-game`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-clinching-game`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_clinching_game_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-clinching-game-season`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-clinching-game-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_clinching_game_series
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-clinching-game-series`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-clinching-game-series`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_clinching_game_totals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-clinching-game-totals`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-clinching-game-totals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_elimination_game
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-elimination-game`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-elimination-game`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_elimination_game_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-elimination-game-season`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-elimination-game-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_elimination_game_series
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-elimination-game-series`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-elimination-game-series`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_elimination_game_totals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-elimination-game-totals`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-elimination-game-totals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_playoff_win_streak_multiple_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-playoff-win-streak-multiple-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-playoff-win-streak-multiple-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_point_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-point-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-point-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_road_point_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-road-point-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-road-point-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_road_win_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-road-win-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-road-win-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_scf_career
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-scf-career`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-scf-career`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_scf_game
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-scf-game`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-scf-game`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_scf_period
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-scf-period`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-scf-period`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_scf_series
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-scf-series`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-scf-series`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_scf_series_shutout_sequence
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-scf-series-shutout-sequence`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-scf-series-shutout-sequence`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_scf_series_shutout_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-scf-series-shutout-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-scf-series-shutout-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_scf_shutout_sequence_multiple_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-scf-shutout-sequence-multiple-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-scf-shutout-sequence-multiple-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_scf_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-scf-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-scf-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_scf_win_streak_multiple_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-scf-win-streak-multiple-seasons`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-scf-win-streak-multiple-seasons`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_season_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-season-scoring`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-season-scoring`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_season_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-season-stats`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-season-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_season_stats_incl_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie_season_stats_incl_playoffs`
-
-**URL template:** `https://records.nhl.com/site/api/goalie_season_stats_incl_playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_shutout_games_streak_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-shutout-games-streak-playoffs`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-shutout-games-streak-playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_shutout_games_streak_regular_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-shutout-games-streak-regular-season`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-shutout-games-streak-regular-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_shutout_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-shutout-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-shutout-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-stats`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_undefeated_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-undefeated-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-undefeated-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_undefeated_streak_first_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-undefeated-streak-first-season`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-undefeated-streak-first-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_win_plateaus
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-win-plateaus`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-win-plateaus`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_win_streak
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-win-streak`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-win-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_youngest_shutouts
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-youngest-shutouts`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-youngest-shutouts`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### goalie_youngest_winners
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `goalie-youngest-winners`
-
-**URL template:** `https://records.nhl.com/site/api/goalie-youngest-winners`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### hof_office
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `hof/office`
-
-**URL template:** `https://records.nhl.com/site/api/hof/office`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### hof_office_officeId
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `hof/office/{officeId}`
-
-**URL template:** `https://records.nhl.com/site/api/hof/office/{officeId}`
-
-**Path parameters:**
-|name     |regex |
-|:--------|:-----|
-|officeId |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### hof_players
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `hof/players`
-
-**URL template:** `https://records.nhl.com/site/api/hof/players`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### hof_players_officeId
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `hof/players/{officeId}`
-
-**URL template:** `https://records.nhl.com/site/api/hof/players/{officeId}`
-
-**Path parameters:**
-|name     |regex |
-|:--------|:-----|
-|officeId |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### home_team_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `home-team-record`
-
-**URL template:** `https://records.nhl.com/site/api/home-team-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_both_teams_game_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-both-teams-game-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-both-teams-game-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_both_teams_period_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-both-teams-period-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-both-teams-period-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_fastest_skater_goals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-fastest-skater-goals`
-
-**URL template:** `https://records.nhl.com/site/api/international-fastest-skater-goals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_fastest_three_goals_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-fastest-three-goals-both-teams`
-
-**URL template:** `https://records.nhl.com/site/api/international-fastest-three-goals-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_fastest_three_goals_one_skater
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-fastest-three-goals-one-skater`
-
-**URL template:** `https://records.nhl.com/site/api/international-fastest-three-goals-one-skater`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_fastest_three_goals_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-fastest-three-goals-one-team`
-
-**URL template:** `https://records.nhl.com/site/api/international-fastest-three-goals-one-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_fastest_two_goals_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-fastest-two-goals-both-teams`
-
-**URL template:** `https://records.nhl.com/site/api/international-fastest-two-goals-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_fastest_two_goals_one_skater
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-fastest-two-goals-one-skater`
-
-**URL template:** `https://records.nhl.com/site/api/international-fastest-two-goals-one-skater`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_fastest_two_goals_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-fastest-two-goals-one-team`
-
-**URL template:** `https://records.nhl.com/site/api/international-fastest-two-goals-one-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_goaltender_career_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-goaltender-career-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-goaltender-career-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_goaltender_game_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-goaltender-game-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-goaltender-game-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_goaltender_period_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-goaltender-period-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-goaltender-period-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_goaltender_tournament_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-goaltender-tournament-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-goaltender-tournament-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_playoff_series_details
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-playoff-series-details`
-
-**URL template:** `https://records.nhl.com/site/api/international-playoff-series-details`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_skater_career_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-skater-career-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-skater-career-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_skater_game_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-skater-game-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-skater-game-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_skater_penalty_shots
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-skater-penalty-shots`
-
-**URL template:** `https://records.nhl.com/site/api/international-skater-penalty-shots`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_skater_period_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-skater-period-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-skater-period-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_skater_short_handed_goals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-skater-short-handed-goals`
-
-**URL template:** `https://records.nhl.com/site/api/international-skater-short-handed-goals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_skater_tournament_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-skater-tournament-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-skater-tournament-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_team_all_time_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-team-all-time-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-team-all-time-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_team_game_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-team-game-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-team-game-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_team_period_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-team-period-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-team-period-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_team_tournament_record
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-team-tournament-record`
-
-**URL template:** `https://records.nhl.com/site/api/international-team-tournament-record`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### international_tournament_winner
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `international-tournament-winner`
-
-**URL template:** `https://records.nhl.com/site/api/international-tournament-winner`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### league_playoff_year_totals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `league-playoff-year-totals`
-
-**URL template:** `https://records.nhl.com/site/api/league-playoff-year-totals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### logo
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `logo`
-
-**URL template:** `https://records.nhl.com/site/api/logo`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### media_three_star
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `media-three-star`
-
-**URL template:** `https://records.nhl.com/site/api/media-three-star`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### menu
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `{franchiseTricode}/menu`
-
-**URL template:** `https://records.nhl.com/site/api/{franchiseTricode}/menu`
-
-**Path parameters:**
-|name             |regex |
-|:----------------|:-----|
-|franchiseTricode |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### meta_data
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `meta-data/{path}`
-
-**URL template:** `https://records.nhl.com/site/api/meta-data/{path}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|path |.*    |
-
-**Query parameters (documented):**
-|name   |type   |
-|:------|:------|
-|season |string |
-
----
-
-### milestone_100_point_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-100-point-season`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-100-point-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_100_point_season_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-100-point-season/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-100-point-season/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_1000_point_career
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-1000-point-career`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-1000-point-career`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_1000_point_career_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-1000-point-career/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-1000-point-career/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_5_goal_game
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-5-goal-game`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-5-goal-game`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_5_goal_game_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-5-goal-game/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-5-goal-game/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_50_goal_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-50-goal-season`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-50-goal-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_50_goal_season_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-50-goal-season/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-50-goal-season/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_500_goal_career
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-500-goal-career`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-500-goal-career`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_500_goal_career_id
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-500-goal-career/{id}`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-500-goal-career/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### milestone_tracker
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `milestone-tracker`
-
-**URL template:** `https://records.nhl.com/site/api/milestone-tracker`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### neutral_site_standings
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `neutral-site-standings`
-
-**URL template:** `https://records.nhl.com/site/api/neutral-site-standings`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### non_shutout_streak_incl_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `non-shutout-streak-incl-playoffs`
-
-**URL template:** `https://records.nhl.com/site/api/non-shutout-streak-incl-playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### officials
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `officials`
-
-**URL template:** `https://records.nhl.com/site/api/officials`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### officials_type
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `officials/{type}`
-
-**URL template:** `https://records.nhl.com/site/api/officials/{type}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|type |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### penalty_shots
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `penalty-shots`
-
-**URL template:** `https://records.nhl.com/site/api/penalty-shots`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### phwa_all_star_team
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `phwa-all-star-team`
-
-**URL template:** `https://records.nhl.com/site/api/phwa-all-star-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### ping
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `ping`
-
-**URL template:** `https://records.nhl.com/site/api/ping`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
----
-
-### player
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `player`
-
-**URL template:** `https://records.nhl.com/site/api/player`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
 
-### player_byTeam
-**Base URL:** `https://records.nhl.com/site/api/`
+## all_star_goaltender_career_stats
+**URL Template**
+`https://records.nhl.com/site/api/all-star-goaltender-career-stats`
 
-**Path template:** `player/byTeam/{teamId}`
-
-**URL template:** `https://records.nhl.com/site/api/player/byTeam/{teamId}`
-
-**Path parameters:**
-|name   |regex |
-|:------|:-----|
-|teamId |NA    |
-
-**Query parameters (documented):** (none)
-
----
-
-### player_game_stats
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `player-game-stats`
-
-**URL template:** `https://records.nhl.com/site/api/player-game-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### player_id
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `player/{id}`
+## all_star_goaltender_game_stats
+**URL Template**
+`https://records.nhl.com/site/api/all-star-goaltender-game-stats`
 
-**URL template:** `https://records.nhl.com/site/api/player/{id}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|id   |NA    |
-
-**Query parameters (documented):** (none)
-
 ---
-
-### player_stanley_cup_wins
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `player-stanley-cup-wins`
+## all_star_goaltender_period_stats
+**URL Template**
+`https://records.nhl.com/site/api/all-star-goaltender-period-stats`
 
-**URL template:** `https://records.nhl.com/site/api/player-stanley-cup-wins`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### player_stats
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `player-stats`
+## all_star_skater_career_stats
+**URL Template**
+`https://records.nhl.com/site/api/all-star-skater-career-stats`
 
-**URL template:** `https://records.nhl.com/site/api/player-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_captains
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-captains`
+## all_star_skater_game_stats
+**URL Template**
+`https://records.nhl.com/site/api/all-star-skater-game-stats`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-captains`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_franchise_game_by_game_records
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-franchise-game-by-game-records`
+## all_star_skater_period_stats
+**URL Template**
+`https://records.nhl.com/site/api/all-star-skater-period-stats`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-franchise-game-by-game-records`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_franchise_vs_team
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-franchise-vs-team`
+## all_star_team_game_stats
+**URL Template**
+`https://records.nhl.com/site/api/all-star-team-game-stats`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-franchise-vs-team`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_game_overtime_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-game-overtime-scoring`
+## all_star_team_period_stats
+**URL Template**
+`https://records.nhl.com/site/api/all-star-team-period-stats`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-game-overtime-scoring`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_goalie_series_stats
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-goalie-series-stats`
+## all_star_team_position_leaders
+**URL Template**
+`https://records.nhl.com/site/api/all_star_team_position_leaders`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-goalie-series-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_round_robin_game
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-round-robin-game`
+## all_time_record_vs_franchise
+**URL Template**
+`https://records.nhl.com/site/api/all-time-record-vs-franchise`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-round-robin-game`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_series
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-series`
+## attendance
+**URL Template**
+`https://records.nhl.com/site/api/attendance`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-series`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_series_byFinal
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-series/byFinal`
+## away_team_record
+**URL Template**
+`https://records.nhl.com/site/api/away-team-record`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-series/byFinal`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_series_bySeason
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-series/bySeason/{seasonId}`
+## comeback_league_wins
+**URL Template**
+`https://records.nhl.com/site/api/comeback-league-wins`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-series/bySeason/{seasonId}`
-
-**Path parameters:**
-|name     |regex |
-|:--------|:-----|
-|seasonId |NA    |
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_series_bySeries
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-series/bySeries/{seriesLetter}`
+## component_season
+**URL Template**
+`https://records.nhl.com/site/api/component-season`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-series/bySeries/{seriesLetter}`
-
-**Path parameters:**
-|name         |regex |
-|:------------|:-----|
-|seriesLetter |NA    |
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_skater_series_stats
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-skater-series-stats`
+## consecutive_100_point_seasons
+**URL Template**
+`https://records.nhl.com/site/api/consecutive-100-point-seasons`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-skater-series-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_team_series_stats
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-team-series-stats`
+## consecutive_20_goal_seasons
+**URL Template**
+`https://records.nhl.com/site/api/consecutive-20-goal-seasons`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-team-series-stats`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### playoff_team_series_stats_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `playoff-team-series-stats-both-teams`
+## consecutive_30_goal_seasons
+**URL Template**
+`https://records.nhl.com/site/api/consecutive-30-goal-seasons`
 
-**URL template:** `https://records.nhl.com/site/api/playoff-team-series-stats-both-teams`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### record_category
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `record-category`
+## consecutive_30_win_seasons
+**URL Template**
+`https://records.nhl.com/site/api/consecutive-30-win-seasons`
 
-**URL template:** `https://records.nhl.com/site/api/record-category`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### record_detail
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `{franchiseTricode}/record-detail`
+## consecutive_40_goal_seasons
+**URL Template**
+`https://records.nhl.com/site/api/consecutive-40-goal-seasons`
 
-**URL template:** `https://records.nhl.com/site/api/{franchiseTricode}/record-detail`
-
-**Path parameters:**
-|name             |regex |
-|:----------------|:-----|
-|franchiseTricode |NA    |
-
-**Query parameters (documented):** (none)
-
 ---
-
-### record_meta_details
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `record-meta-details/{path}`
+## consecutive_40_win_seasons
+**URL Template**
+`https://records.nhl.com/site/api/consecutive-40-win-seasons`
 
-**URL template:** `https://records.nhl.com/site/api/record-meta-details/{path}`
-
-**Path parameters:**
-|name |regex |
-|:----|:-----|
-|path |.*    |
-
-**Query parameters (documented):** (none)
-
 ---
-
-### record_video_detail
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `record-video-detail`
+## consecutive_50_goal_seasons
+**URL Template**
+`https://records.nhl.com/site/api/consecutive-50-goal-seasons`
 
-**URL template:** `https://records.nhl.com/site/api/record-video-detail`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### scf_appearances_streak
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `scf-appearances-streak`
+## consecutive_60_goal_seasons
+**URL Template**
+`https://records.nhl.com/site/api/consecutive-60-goal-seasons`
 
-**URL template:** `https://records.nhl.com/site/api/scf-appearances-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### scf_franchise_totals
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `scf-franchise-totals`
+## fastest_2_goals
+**URL Template**
+`https://records.nhl.com/site/api/fastest-2-goals`
 
-**URL template:** `https://records.nhl.com/site/api/scf-franchise-totals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### scf_situational_records
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `scf-situational-records`
+## fastest_2_goals_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/fastest-2-goals-both-teams`
 
-**URL template:** `https://records.nhl.com/site/api/scf-situational-records`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### scf_team_totals
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `scf-team-totals`
+## fastest_2_goals_from_period_start_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/fastest-2-goals-from-period-start-both-teams`
 
-**URL template:** `https://records.nhl.com/site/api/scf-team-totals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### scoring_plateaus
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `scoring-plateaus`
+## fastest_2_goals_from_period_start_one_skater
+**URL Template**
+`https://records.nhl.com/site/api/fastest-2-goals-from-period-start-one-skater`
 
-**URL template:** `https://records.nhl.com/site/api/scoring-plateaus`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### season_event
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `season/event`
+## fastest_2_goals_from_period_start_one_team
+**URL Template**
+`https://records.nhl.com/site/api/fastest-2-goals-from-period-start-one-team`
 
-**URL template:** `https://records.nhl.com/site/api/season/event`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### season_event_games
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `season/event/games`
+## fastest_2_goals_one_team
+**URL Template**
+`https://records.nhl.com/site/api/fastest-2-goals-one-team`
 
-**URL template:** `https://records.nhl.com/site/api/season/event/games`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### season_event_offseason_games_outside_north_america
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `season/event/offseason-games-outside-north-america`
+## fastest_3_assists
+**URL Template**
+`https://records.nhl.com/site/api/fastest-3-assists`
 
-**URL template:** `https://records.nhl.com/site/api/season/event/offseason-games-outside-north-america`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### season_event_preseason_games_outside_north_america
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `season/event/preseason-games-outside-north-america`
+## fastest_3_goals
+**URL Template**
+`https://records.nhl.com/site/api/fastest-3-goals`
 
-**URL template:** `https://records.nhl.com/site/api/season/event/preseason-games-outside-north-america`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### series_situational_records
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `series-situational-records`
+## fastest_3_goals_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/fastest-3-goals-both-teams`
 
-**URL template:** `https://records.nhl.com/site/api/series-situational-records`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### shootout_goalie_career
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `shootout-goalie-career`
+## fastest_3_goals_from_period_start_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/fastest-3-goals-from-period-start-both-teams`
 
-**URL template:** `https://records.nhl.com/site/api/shootout-goalie-career`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### shootout_goalie_season
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `shootout-goalie-season`
+## fastest_3_goals_from_period_start_one_team
+**URL Template**
+`https://records.nhl.com/site/api/fastest-3-goals-from-period-start-one-team`
 
-**URL template:** `https://records.nhl.com/site/api/shootout-goalie-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### shootout_skaters_career
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `shootout-skaters-career`
+## fastest_3_goals_one_team
+**URL Template**
+`https://records.nhl.com/site/api/fastest-3-goals-one-team`
 
-**URL template:** `https://records.nhl.com/site/api/shootout-skaters-career`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### shootout_skaters_season
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `shootout-skaters-season`
+## fastest_4_goals_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/fastest-4-goals-both-teams`
 
-**URL template:** `https://records.nhl.com/site/api/shootout-skaters-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_assist_streak
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-assist-streak`
+## fastest_4_goals_one_team
+**URL Template**
+`https://records.nhl.com/site/api/fastest-4-goals-one-team`
 
-**URL template:** `https://records.nhl.com/site/api/skater-assist-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_assist_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-assist-streak-start-of-season`
+## fastest_5_goals_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/fastest-5-goals-both-teams`
 
-**URL template:** `https://records.nhl.com/site/api/skater-assist-streak-start-of-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_career_scoring_by_position
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-career-scoring-by-position`
+## fastest_5_goals_one_team
+**URL Template**
+`https://records.nhl.com/site/api/fastest-5-goals-one-team`
 
-**URL template:** `https://records.nhl.com/site/api/skater-career-scoring-by-position`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_career_scoring_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-career-scoring-playoffs`
+## fastest_6_goals_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/fastest-6-goals-both-teams`
 
-**URL template:** `https://records.nhl.com/site/api/skater-career-scoring-playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_career_scoring_regular_plus_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-career-scoring-regular-plus-playoffs`
+## fastest_goals_start_of_period
+**URL Template**
+`https://records.nhl.com/site/api/fastest-goals-start-of-period`
 
-**URL template:** `https://records.nhl.com/site/api/skater-career-scoring-regular-plus-playoffs`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_career_scoring_regular_season
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-career-scoring-regular-season`
+## games_shutout_streak
+**URL Template**
+`https://records.nhl.com/site/api/games-shutout-streak`
 
-**URL template:** `https://records.nhl.com/site/api/skater-career-scoring-regular-season`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_first_game_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-first-game-scoring`
+## home_team_record
+**URL Template**
+`https://records.nhl.com/site/api/home-team-record`
 
-**URL template:** `https://records.nhl.com/site/api/skater-first-game-scoring`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_first_season_game_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-first-season-game-scoring`
+## league_playoff_year_totals
+**URL Template**
+`https://records.nhl.com/site/api/league-playoff-year-totals`
 
-**URL template:** `https://records.nhl.com/site/api/skater-first-season-game-scoring`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_franchise_totals
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-franchise-totals`
+## logo
+**URL Template**
+`https://records.nhl.com/site/api/logo`
 
-**URL template:** `https://records.nhl.com/site/api/skater-franchise-totals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_game_assists
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-game-assists`
+## media_three_star
+**URL Template**
+`https://records.nhl.com/site/api/media-three-star`
 
-**URL template:** `https://records.nhl.com/site/api/skater-game-assists`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_game_goals
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-game-goals`
+## milestone_100_point_season
+**URL Template**
+`https://records.nhl.com/site/api/milestone-100-point-season`
 
-**URL template:** `https://records.nhl.com/site/api/skater-game-goals`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_game_penalties
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-game-penalties`
+## milestone_100_point_season_id
+**URL Template**
+`https://records.nhl.com/site/api/milestone-100-point-season/{id}`
 
-**URL template:** `https://records.nhl.com/site/api/skater-game-penalties`
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_game_penalty_minutes
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-game-penalty-minutes`
 
-**URL template:** `https://records.nhl.com/site/api/skater-game-penalty-minutes`
+## milestone_1000_point_career
+**URL Template**
+`https://records.nhl.com/site/api/milestone-1000-point-career`
 
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_game_points
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-game-points`
 
-**URL template:** `https://records.nhl.com/site/api/skater-game-points`
+## milestone_1000_point_career_id
+**URL Template**
+`https://records.nhl.com/site/api/milestone-1000-point-career/{id}`
 
-**Path parameters:** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_game_power_play_goals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-game-power-play-goals`
-
-**URL template:** `https://records.nhl.com/site/api/skater-game-power-play-goals`
 
-**Path parameters:** (none)
+## milestone_5_goal_game
+**URL Template**
+`https://records.nhl.com/site/api/milestone-5-goal-game`
 
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_game_shorthanded_goals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-game-shorthanded-goals`
-
-**URL template:** `https://records.nhl.com/site/api/skater-game-shorthanded-goals`
 
-**Path parameters:** (none)
+## milestone_5_goal_game_id
+**URL Template**
+`https://records.nhl.com/site/api/milestone-5-goal-game/{id}`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
 ---
 
-### skater_game_shots
-**Base URL:** `https://records.nhl.com/site/api/`
+## milestone_50_goal_season
+**URL Template**
+`https://records.nhl.com/site/api/milestone-50-goal-season`
 
-**Path template:** `skater-game-shots`
-
-**URL template:** `https://records.nhl.com/site/api/skater-game-shots`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
 
-### skater_goal_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## milestone_50_goal_season_id
+**URL Template**
+`https://records.nhl.com/site/api/milestone-50-goal-season/{id}`
 
-**Path template:** `skater-goal-streak`
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
-**URL template:** `https://records.nhl.com/site/api/skater-goal-streak`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_latest_game_tying_goal
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-latest-game-tying-goal`
+## milestone_500_goal_career
+**URL Template**
+`https://records.nhl.com/site/api/milestone-500-goal-career`
 
-**URL template:** `https://records.nhl.com/site/api/skater-latest-game-tying-goal`
-
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_latest_go_ahead_goal
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-latest-go-ahead-goal`
+## milestone_500_goal_career_id
+**URL Template**
+`https://records.nhl.com/site/api/milestone-500-goal-career/{id}`
 
-**URL template:** `https://records.nhl.com/site/api/skater-latest-go-ahead-goal`
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_latest_goals
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-latest-goals`
 
-**URL template:** `https://records.nhl.com/site/api/skater-latest-goals`
+## milestone_tracker
+**URL Template**
+`https://records.nhl.com/site/api/milestone-tracker`
 
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_latest_series_clinching_goal
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-latest-series-clinching-goal`
 
-**URL template:** `https://records.nhl.com/site/api/skater-latest-series-clinching-goal`
+## neutral_site_standings
+**URL Template**
+`https://records.nhl.com/site/api/neutral-site-standings`
 
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_most_goals_1st_50_games
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-most-goals-1st-50-games`
 
-**URL template:** `https://records.nhl.com/site/api/skater-most-goals-1st-50-games`
+## non_shutout_streak_incl_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/non-shutout-streak-incl-playoffs`
 
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_multi_assist_games_career
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-multi-assist-games-career`
 
-**URL template:** `https://records.nhl.com/site/api/skater-multi-assist-games-career`
+## penalty_shots
+**URL Template**
+`https://records.nhl.com/site/api/penalty-shots`
 
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_multi_assist_games_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-multi-assist-games-season`
 
-**URL template:** `https://records.nhl.com/site/api/skater-multi-assist-games-season`
+## ping
+**URL Template**
+`https://records.nhl.com/site/api/ping`
 
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_multi_goal_games_career
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-multi-goal-games-career`
 
-**URL template:** `https://records.nhl.com/site/api/skater-multi-goal-games-career`
+## record_category
+**URL Template**
+`https://records.nhl.com/site/api/record-category`
 
-**Path parameters:** (none)
-
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_multi_goal_games_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-multi-goal-games-season`
 
-**URL template:** `https://records.nhl.com/site/api/skater-multi-goal-games-season`
+## record_meta_details
+**URL Template**
+`https://records.nhl.com/site/api/record-meta-details/{path}`
 
-**Path parameters:** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| path | .*    |
 
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_multi_point_games_career
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-multi-point-games-career`
-
-**URL template:** `https://records.nhl.com/site/api/skater-multi-point-games-career`
 
-**Path parameters:** (none)
+## record_video_detail
+**URL Template**
+`https://records.nhl.com/site/api/record-video-detail`
 
-**Query parameters (documented):** (none)
-
 ---
-
-### skater_multi_point_games_season
-**Base URL:** `https://records.nhl.com/site/api/`
-
-**Path template:** `skater-multi-point-games-season`
-
-**URL template:** `https://records.nhl.com/site/api/skater-multi-point-games-season`
-
-**Path parameters:** (none)
 
-**Query parameters (documented):** (none)
+## scoring_plateaus
+**URL Template**
+`https://records.nhl.com/site/api/scoring-plateaus`
 
 ---
 
-### skater_multipoint_games_career_by_position
-**Base URL:** `https://records.nhl.com/site/api/`
+## season_event
+**URL Template**
+`https://records.nhl.com/site/api/season/event`
 
-**Path template:** `skater-multipoint-games-career-by-position`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-multipoint-games-career-by-position`
+## season_event_games
+**URL Template**
+`https://records.nhl.com/site/api/season/event/games`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## season_event_offseason_games_outside_north_america
+**URL Template**
+`https://records.nhl.com/site/api/season/event/offseason-games-outside-north-america`
 
 ---
 
-### skater_outdoor_fastest_goal_from_period_start
-**Base URL:** `https://records.nhl.com/site/api/`
+## season_event_preseason_games_outside_north_america
+**URL Template**
+`https://records.nhl.com/site/api/season/event/preseason-games-outside-north-america`
 
-**Path template:** `skater-outdoor-fastest-goal-from-period-start`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-outdoor-fastest-goal-from-period-start`
+## series_situational_records
+**URL Template**
+`https://records.nhl.com/site/api/series-situational-records`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## special_event
+**URL Template**
+`https://records.nhl.com/site/api/special-event`
 
 ---
 
-### skater_outdoor_totals_career
-**Base URL:** `https://records.nhl.com/site/api/`
+## three_or_more_goal_games_career
+**URL Template**
+`https://records.nhl.com/site/api/three-or-more-goal-games-career`
 
-**Path template:** `skater-outdoor-totals-career`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-outdoor-totals-career`
+## venue
+**URL Template**
+`https://records.nhl.com/site/api/venue`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## yearly_playoff_series_details
+**URL Template**
+`https://records.nhl.com/site/api/yearly-playoff-series-details`
 
 ---
 
-### skater_outdoor_totals_game
-**Base URL:** `https://records.nhl.com/site/api/`
+# Franchise
 
-**Path template:** `skater-outdoor-totals-game`
+## franchise
+**URL Template**
+`https://records.nhl.com/site/api/franchise`
 
-**URL template:** `https://records.nhl.com/site/api/skater-outdoor-totals-game`
-
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## franchise_all_time_game_7_record
+**URL Template**
+`https://records.nhl.com/site/api/franchise-all-time-game-7-record`
 
 ---
 
-### skater_outdoor_totals_period
-**Base URL:** `https://records.nhl.com/site/api/`
+## franchise_all_time_overtime_record
+**URL Template**
+`https://records.nhl.com/site/api/franchise-all-time-overtime-record`
 
-**Path template:** `skater-outdoor-totals-period`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-outdoor-totals-period`
+## franchise_detail
+**URL Template**
+`https://records.nhl.com/site/api/franchise-detail`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## franchise_home_point_streak_vs_franchise
+**URL Template**
+`https://records.nhl.com/site/api/franchise-home-point-streak-vs-franchise`
 
 ---
 
-### skater_period_penalties
-**Base URL:** `https://records.nhl.com/site/api/`
+## franchise_home_win_streak_vs_franchise
+**URL Template**
+`https://records.nhl.com/site/api/franchise-home-win-streak-vs-franchise`
 
-**Path template:** `skater-period-penalties`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-period-penalties`
+## franchise_playoff_appearances
+**URL Template**
+`https://records.nhl.com/site/api/franchise-playoff-appearances`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## franchise_playoff_streak
+**URL Template**
+`https://records.nhl.com/site/api/franchise-playoff-streak`
 
 ---
 
-### skater_period_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
+## franchise_point_streak_vs_franchise
+**URL Template**
+`https://records.nhl.com/site/api/franchise-point-streak-vs-franchise`
 
-**Path template:** `skater-period-scoring`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-period-scoring`
+## franchise_road_point_streak_vs_franchise
+**URL Template**
+`https://records.nhl.com/site/api/franchise-road-point-streak-vs-franchise`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## franchise_road_win_streak_vs_franchise
+**URL Template**
+`https://records.nhl.com/site/api/franchise-road-win-streak-vs-franchise`
 
 ---
 
-### skater_period_shots
-**Base URL:** `https://records.nhl.com/site/api/`
+## franchise_season_opener_standings
+**URL Template**
+`https://records.nhl.com/site/api/franchise-season-opener-standings`
 
-**Path template:** `skater-period-shots`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-period-shots`
+## franchise_season_results
+**URL Template**
+`https://records.nhl.com/site/api/franchise-season-results`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## franchise_stanley_cup_final_appearance_streak
+**URL Template**
+`https://records.nhl.com/site/api/franchise-stanley-cup-final-appearance-streak`
 
 ---
 
-### skater_playoff_clinching_game
-**Base URL:** `https://records.nhl.com/site/api/`
+## franchise_stanley_cup_final_win_streak
+**URL Template**
+`https://records.nhl.com/site/api/franchise-stanley-cup-final-win-streak`
 
-**Path template:** `skater-playoff-clinching-game`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-clinching-game`
+## franchise_team_totals
+**URL Template**
+`https://records.nhl.com/site/api/franchise-team-totals`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## franchise_totals
+**URL Template**
+`https://records.nhl.com/site/api/franchise-totals`
 
 ---
 
-### skater_playoff_clinching_game_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## franchise_win_streak_vs_franchise
+**URL Template**
+`https://records.nhl.com/site/api/franchise-win-streak-vs-franchise`
 
-**Path template:** `skater-playoff-clinching-game-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-clinching-game-season`
+## comeback_franchise_three_goal_games
+**URL Template**
+`https://records.nhl.com/site/api/comeback-franchise-three-goal-games`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## comeback_franchise_wins
+**URL Template**
+`https://records.nhl.com/site/api/comeback-franchise-wins`
 
 ---
 
-### skater_playoff_clinching_game_series
-**Base URL:** `https://records.nhl.com/site/api/`
+# Coach
 
-**Path template:** `skater-playoff-clinching-game-series`
+## coach
+**URL Template**
+`https://records.nhl.com/site/api/coach`
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-clinching-game-series`
+---
 
-**Path parameters:** (none)
+## coach_id
+**URL Template**
+`https://records.nhl.com/site/api/coach/{id}`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
 ---
-
-### skater_playoff_clinching_game_totals
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-playoff-clinching-game-totals`
+## coach_career_records
+**URL Template**
+`https://records.nhl.com/site/api/coach-career-records`
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-clinching-game-totals`
+---
 
-**Path parameters:** (none)
+## coach_career_records_id
+**URL Template**
+`https://records.nhl.com/site/api/coach-career-records/{id}`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
 ---
 
-### skater_playoff_elimination_game
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_career_records_regular_plus_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/coach-career-records-regular-plus-playoffs`
 
-**Path template:** `skater-playoff-elimination-game`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-elimination-game`
+## coach_fewest_games_to_100_playoff_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-100-playoff-wins`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_fewest_games_to_100_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-100-wins`
 
 ---
 
-### skater_playoff_elimination_game_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_fewest_games_to_1000_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-1000-wins`
 
-**Path template:** `skater-playoff-elimination-game-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-elimination-game-season`
+## coach_fewest_games_to_150_playoff_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-150-playoff-wins`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_fewest_games_to_200_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-200-wins`
 
 ---
 
-### skater_playoff_elimination_game_series
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_fewest_games_to_300_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-300-wins`
 
-**Path template:** `skater-playoff-elimination-game-series`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-elimination-game-series`
+## coach_fewest_games_to_400_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-400-wins`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_fewest_games_to_50_playoff_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-50-playoff-wins`
 
 ---
 
-### skater_playoff_elimination_game_totals
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_fewest_games_to_500_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-500-wins`
 
-**Path template:** `skater-playoff-elimination-game-totals`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-elimination-game-totals`
+## coach_fewest_games_to_600_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-600-wins`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_fewest_games_to_700_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-700-wins`
 
 ---
 
-### skater_playoff_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_fewest_games_to_800_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-800-wins`
 
-**Path template:** `skater-playoff-scoring`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-scoring`
+## coach_fewest_games_to_900_wins
+**URL Template**
+`https://records.nhl.com/site/api/coach-fewest-games-to-900-wins`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_first_game
+**URL Template**
+`https://records.nhl.com/site/api/coach-first-game`
 
 ---
 
-### skater_playoff_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_first_series_win
+**URL Template**
+`https://records.nhl.com/site/api/coach-first-series-win`
 
-**Path template:** `skater-playoff-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-playoff-streak`
+## coach_first_stanley_cup_win
+**URL Template**
+`https://records.nhl.com/site/api/coach-first-stanley-cup-win`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_first_win
+**URL Template**
+`https://records.nhl.com/site/api/coach-first-win`
 
 ---
-
-### skater_point_streak
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-point-streak`
+## coach_franchise_records
+**URL Template**
+`https://records.nhl.com/site/api/coach-franchise-records`
 
-**URL template:** `https://records.nhl.com/site/api/skater-point-streak`
+---
 
-**Path parameters:** (none)
+## coach_franchise_records_id
+**URL Template**
+`https://records.nhl.com/site/api/coach-franchise-records/{id}`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
 ---
-
-### skater_point_streak_multiple_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-point-streak-multiple-playoffs`
+## coach_franchise_records_regular_plus_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/coach-franchise-records-regular-plus-playoffs`
 
-**URL template:** `https://records.nhl.com/site/api/skater-point-streak-multiple-playoffs`
-
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_franchise_season_records
+**URL Template**
+`https://records.nhl.com/site/api/coach-franchise-season-records`
 
 ---
 
-### skater_point_streak_start_of_career
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_franchise_season_records_id
+**URL Template**
+`https://records.nhl.com/site/api/coach-franchise-season-records/{id}`
 
-**Path template:** `skater-point-streak-start-of-career`
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
-**URL template:** `https://records.nhl.com/site/api/skater-point-streak-start-of-career`
-
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_game_seven_career
+**URL Template**
+`https://records.nhl.com/site/api/coach-game-seven-career`
 
 ---
 
-### skater_real_time_stats_career
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_game_seven_franchise
+**URL Template**
+`https://records.nhl.com/site/api/coach-game-seven-franchise`
 
-**Path template:** `skater-real-time-stats-career`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-career`
+## coach_game_seven_streak
+**URL Template**
+`https://records.nhl.com/site/api/coach-game-seven-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_most_wins_100_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-100-games`
 
 ---
 
-### skater_real_time_stats_game_blocked_shots
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_most_wins_100_playoff_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-100-playoff-games`
 
-**Path template:** `skater-real-time-stats-game-blocked-shots`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-game-blocked-shots`
+## coach_most_wins_1000_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-1000-games`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_most_wins_150_playoff_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-150-playoff-games`
 
 ---
 
-### skater_real_time_stats_game_faceoffs
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_most_wins_200_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-200-games`
 
-**Path template:** `skater-real-time-stats-game-faceoffs`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-game-faceoffs`
+## coach_most_wins_200_playoff_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-200-playoff-games`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_most_wins_300_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-300-games`
 
 ---
 
-### skater_real_time_stats_game_giveaways
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_most_wins_400_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-400-games`
 
-**Path template:** `skater-real-time-stats-game-giveaways`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-game-giveaways`
+## coach_most_wins_50_playoff_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-50-playoff-games`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_most_wins_500_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-500-games`
 
 ---
 
-### skater_real_time_stats_game_hits
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_most_wins_600_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-600-games`
 
-**Path template:** `skater-real-time-stats-game-hits`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-game-hits`
+## coach_most_wins_700_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-700-games`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_most_wins_800_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-800-games`
 
 ---
 
-### skater_real_time_stats_game_missed_shots
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_most_wins_900_games
+**URL Template**
+`https://records.nhl.com/site/api/coach-most-wins-900-games`
 
-**Path template:** `skater-real-time-stats-game-missed-shots`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-game-missed-shots`
+## coach_playoff_series_totals
+**URL Template**
+`https://records.nhl.com/site/api/coach-playoff-series-totals`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_playoff_streak
+**URL Template**
+`https://records.nhl.com/site/api/coach-playoff-streak`
 
 ---
 
-### skater_real_time_stats_game_shifts
-**Base URL:** `https://records.nhl.com/site/api/`
+## coach_stanley_cup_consecutive_streak
+**URL Template**
+`https://records.nhl.com/site/api/coach-stanley-cup-consecutive-streak`
 
-**Path template:** `skater-real-time-stats-game-shifts`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-game-shifts`
+## coach_stanley_cup_final_streak
+**URL Template**
+`https://records.nhl.com/site/api/coach-stanley-cup-final-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## coach_stanley_cup_streak
+**URL Template**
+`https://records.nhl.com/site/api/coach-stanley-cup-streak`
 
 ---
 
-### skater_real_time_stats_game_takeaways
-**Base URL:** `https://records.nhl.com/site/api/`
+# General Manager
 
-**Path template:** `skater-real-time-stats-game-takeaways`
+## general_manager
+**URL Template**
+`https://records.nhl.com/site/api/general-manager`
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-game-takeaways`
+---
 
-**Path parameters:** (none)
+## general_manager_id
+**URL Template**
+`https://records.nhl.com/site/api/general-manager/{id}`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
 ---
 
-### skater_real_time_stats_game_time_on_ice
-**Base URL:** `https://records.nhl.com/site/api/`
+## general_manager_career_records
+**URL Template**
+`https://records.nhl.com/site/api/general-manager-career-records`
 
-**Path template:** `skater-real-time-stats-game-time-on-ice`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-game-time-on-ice`
+## general_manager_career_records_regular_plus_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/general-manager-career-records-regular-plus-playoffs`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## general_manager_franchise_records
+**URL Template**
+`https://records.nhl.com/site/api/general-manager-franchise-records`
 
 ---
 
-### skater_real_time_stats_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## general_manager_franchise_records_regular_plus_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/general-manager-franchise-records-regular-plus-playoffs`
 
-**Path template:** `skater-real-time-stats-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-real-time-stats-season`
+## general_manager_franchise_season_records
+**URL Template**
+`https://records.nhl.com/site/api/general-manager-franchise-season-records`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## general_manager_playoff_streak
+**URL Template**
+`https://records.nhl.com/site/api/general-manager-playoff-streak`
 
 ---
-
-### skater_regular_plus_playoff_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-regular-plus-playoff-scoring`
+## general_manager_stanley_cup_final_streak
+**URL Template**
+`https://records.nhl.com/site/api/general-manager-stanley-cup-final-streak`
 
-**URL template:** `https://records.nhl.com/site/api/skater-regular-plus-playoff-scoring`
+---
 
-**Path parameters:** (none)
+# Goalie
 
-**Query parameters (documented):** (none)
+## goalie_career_scoring
+**URL Template**
+`https://records.nhl.com/site/api/goalie-career-scoring`
 
 ---
-
-### skater_regular_season_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `skater-regular-season-scoring`
+## goalie_career_stats
+**URL Template**
+`https://records.nhl.com/site/api/goalie-career-stats`
 
-**URL template:** `https://records.nhl.com/site/api/skater-regular-season-scoring`
-
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_career_stats_incl_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/goalie_career_stats_incl_playoffs`
 
 ---
 
-### skater_rookie_game_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_career_totals_by_franchise
+**URL Template**
+`https://records.nhl.com/site/api/goalie-career-totals-by-franchise`
 
-**Path template:** `skater-rookie-game-scoring`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-rookie-game-scoring`
+## goalie_game_scoring
+**URL Template**
+`https://records.nhl.com/site/api/goalie-game-scoring`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_game_stats
+**URL Template**
+`https://records.nhl.com/site/api/goalie-game-stats`
 
 ---
 
-### skater_scf_career_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_home_point_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-home-point-streak`
 
-**Path template:** `skater-scf-career-scoring`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-scf-career-scoring`
+## goalie_home_win_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-home-win-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_outdoor_totals_career
+**URL Template**
+`https://records.nhl.com/site/api/goalie-outdoor-totals-career`
 
 ---
 
-### skater_scf_game_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_outdoor_totals_game
+**URL Template**
+`https://records.nhl.com/site/api/goalie-outdoor-totals-game`
 
-**Path template:** `skater-scf-game-scoring`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-scf-game-scoring`
+## goalie_outdoor_totals_period
+**URL Template**
+`https://records.nhl.com/site/api/goalie-outdoor-totals-period`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_playoff_clinching_game
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-clinching-game`
 
 ---
 
-### skater_scf_series_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_playoff_clinching_game_season
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-clinching-game-season`
 
-**Path template:** `skater-scf-series-scoring`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-scf-series-scoring`
+## goalie_playoff_clinching_game_series
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-clinching-game-series`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_playoff_clinching_game_totals
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-clinching-game-totals`
 
 ---
 
-### skater_scf_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_playoff_elimination_game
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-elimination-game`
 
-**Path template:** `skater-scf-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-scf-streak`
+## goalie_playoff_elimination_game_season
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-elimination-game-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_playoff_elimination_game_series
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-elimination-game-series`
 
 ---
 
-### skater_youngest_3_point_games
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_playoff_elimination_game_totals
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-elimination-game-totals`
 
-**Path template:** `skater-youngest-3-point-games`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-youngest-3-point-games`
+## goalie_playoff_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_playoff_win_streak_multiple_seasons
+**URL Template**
+`https://records.nhl.com/site/api/goalie-playoff-win-streak-multiple-seasons`
 
 ---
 
-### skater_youngest_4_point_games
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_point_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-point-streak`
 
-**Path template:** `skater-youngest-4-point-games`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-youngest-4-point-games`
+## goalie_road_point_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-road-point-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_road_win_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-road-win-streak`
 
 ---
 
-### skater_youngest_5_point_games
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_scf_career
+**URL Template**
+`https://records.nhl.com/site/api/goalie-scf-career`
 
-**Path template:** `skater-youngest-5-point-games`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-youngest-5-point-games`
+## goalie_scf_game
+**URL Template**
+`https://records.nhl.com/site/api/goalie-scf-game`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_scf_period
+**URL Template**
+`https://records.nhl.com/site/api/goalie-scf-period`
 
 ---
 
-### skater_youngest_goal_scorers
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_scf_series
+**URL Template**
+`https://records.nhl.com/site/api/goalie-scf-series`
 
-**Path template:** `skater-youngest-goal-scorers`
+---
 
-**URL template:** `https://records.nhl.com/site/api/skater-youngest-goal-scorers`
+## goalie_scf_series_shutout_sequence
+**URL Template**
+`https://records.nhl.com/site/api/goalie-scf-series-shutout-sequence`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_scf_series_shutout_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-scf-series-shutout-streak`
 
 ---
 
-### special_event
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_scf_shutout_sequence_multiple_seasons
+**URL Template**
+`https://records.nhl.com/site/api/goalie-scf-shutout-sequence-multiple-seasons`
 
-**Path template:** `special-event`
+---
 
-**URL template:** `https://records.nhl.com/site/api/special-event`
+## goalie_scf_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-scf-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_scf_win_streak_multiple_seasons
+**URL Template**
+`https://records.nhl.com/site/api/goalie-scf-win-streak-multiple-seasons`
 
 ---
 
-### team
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_season_scoring
+**URL Template**
+`https://records.nhl.com/site/api/goalie-season-scoring`
 
-**Path template:** `team`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team`
+## goalie_season_stats
+**URL Template**
+`https://records.nhl.com/site/api/goalie-season-stats`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_season_stats_incl_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/goalie_season_stats_incl_playoffs`
 
 ---
 
-### team_affiliate
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_shutout_games_streak_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/goalie-shutout-games-streak-playoffs`
 
-**Path template:** `team-affiliate`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-affiliate`
+## goalie_shutout_games_streak_regular_season
+**URL Template**
+`https://records.nhl.com/site/api/goalie-shutout-games-streak-regular-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_shutout_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-shutout-streak`
 
 ---
 
-### team_all_time_shootout_records
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_stats
+**URL Template**
+`https://records.nhl.com/site/api/goalie-stats`
 
-**Path template:** `team-all-time-shootout-records`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-all-time-shootout-records`
+## goalie_undefeated_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-undefeated-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_undefeated_streak_first_season
+**URL Template**
+`https://records.nhl.com/site/api/goalie-undefeated-streak-first-season`
 
 ---
 
-### team_by_game_stats
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_win_plateaus
+**URL Template**
+`https://records.nhl.com/site/api/goalie-win-plateaus`
 
-**Path template:** `team-by-game-stats`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-by-game-stats`
+## goalie_win_streak
+**URL Template**
+`https://records.nhl.com/site/api/goalie-win-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## goalie_youngest_shutouts
+**URL Template**
+`https://records.nhl.com/site/api/goalie-youngest-shutouts`
 
 ---
 
-### team_consecutive_series_won
-**Base URL:** `https://records.nhl.com/site/api/`
+## goalie_youngest_winners
+**URL Template**
+`https://records.nhl.com/site/api/goalie-youngest-winners`
 
-**Path template:** `team-consecutive-series-won`
-
-**URL template:** `https://records.nhl.com/site/api/team-consecutive-series-won`
+---
 
-**Path parameters:** (none)
+# Player
 
-**Query parameters (documented):** (none)
+## player
+**URL Template**
+`https://records.nhl.com/site/api/player`
 
 ---
 
-### team_game_consecutive_goals
-**Base URL:** `https://records.nhl.com/site/api/`
+## player_id
+**URL Template**
+`https://records.nhl.com/site/api/player/{id}`
 
-**Path template:** `team-game-consecutive-goals`
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
-**URL template:** `https://records.nhl.com/site/api/team-game-consecutive-goals`
+---
 
-**Path parameters:** (none)
+## player_byTeam
+**URL Template**
+`https://records.nhl.com/site/api/player/byTeam/{teamId}`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name   | Regex |
+|:-------|:------|
+| teamId | NA    |
 
 ---
 
-### team_game_record_and_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
+## player_game_stats
+**URL Template**
+`https://records.nhl.com/site/api/player-game-stats`
 
-**Path template:** `team-game-record-and-scoring`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-game-record-and-scoring`
+## player_stanley_cup_wins
+**URL Template**
+`https://records.nhl.com/site/api/player-stanley-cup-wins`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## player_stats
+**URL Template**
+`https://records.nhl.com/site/api/player-stats`
 
 ---
-
-### team_game_record_and_scoring_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `team-game-record-and-scoring-both-teams`
+# Skater
 
-**URL template:** `https://records.nhl.com/site/api/team-game-record-and-scoring-both-teams`
+## skater_assist_streak
+**URL Template**
+`https://records.nhl.com/site/api/skater-assist-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_assist_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/skater-assist-streak-start-of-season`
 
 ---
 
-### team_non_shutout_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_career_scoring_by_position
+**URL Template**
+`https://records.nhl.com/site/api/skater-career-scoring-by-position`
 
-**Path template:** `team-non-shutout-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-non-shutout-streak`
+## skater_career_scoring_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/skater-career-scoring-playoffs`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_career_scoring_regular_plus_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/skater-career-scoring-regular-plus-playoffs`
 
 ---
 
-### team_outdoor_fastest_2_goals_from_period_start_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_career_scoring_regular_season
+**URL Template**
+`https://records.nhl.com/site/api/skater-career-scoring-regular-season`
 
-**Path template:** `team-outdoor-fastest-2-goals-from-period-start-one-team`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-outdoor-fastest-2-goals-from-period-start-one-team`
+## skater_first_game_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-first-game-scoring`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_first_season_game_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-first-season-game-scoring`
 
 ---
 
-### team_outdoor_fastest_2_goals_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_franchise_totals
+**URL Template**
+`https://records.nhl.com/site/api/skater-franchise-totals`
 
-**Path template:** `team-outdoor-fastest-2-goals-one-team`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-outdoor-fastest-2-goals-one-team`
+## skater_game_assists
+**URL Template**
+`https://records.nhl.com/site/api/skater-game-assists`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_game_goals
+**URL Template**
+`https://records.nhl.com/site/api/skater-game-goals`
 
 ---
 
-### team_outdoor_totals_career
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_game_penalties
+**URL Template**
+`https://records.nhl.com/site/api/skater-game-penalties`
 
-**Path template:** `team-outdoor-totals-career`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-outdoor-totals-career`
+## skater_game_penalty_minutes
+**URL Template**
+`https://records.nhl.com/site/api/skater-game-penalty-minutes`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_game_points
+**URL Template**
+`https://records.nhl.com/site/api/skater-game-points`
 
 ---
 
-### team_outdoor_totals_game_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_game_power_play_goals
+**URL Template**
+`https://records.nhl.com/site/api/skater-game-power-play-goals`
 
-**Path template:** `team-outdoor-totals-game-both-teams`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-outdoor-totals-game-both-teams`
+## skater_game_shorthanded_goals
+**URL Template**
+`https://records.nhl.com/site/api/skater-game-shorthanded-goals`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_game_shots
+**URL Template**
+`https://records.nhl.com/site/api/skater-game-shots`
 
 ---
 
-### team_outdoor_totals_game_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_goal_streak
+**URL Template**
+`https://records.nhl.com/site/api/skater-goal-streak`
 
-**Path template:** `team-outdoor-totals-game-one-team`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-outdoor-totals-game-one-team`
+## skater_latest_game_tying_goal
+**URL Template**
+`https://records.nhl.com/site/api/skater-latest-game-tying-goal`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_latest_go_ahead_goal
+**URL Template**
+`https://records.nhl.com/site/api/skater-latest-go-ahead-goal`
 
 ---
 
-### team_outdoor_totals_period_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_latest_goals
+**URL Template**
+`https://records.nhl.com/site/api/skater-latest-goals`
 
-**Path template:** `team-outdoor-totals-period-both-teams`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-outdoor-totals-period-both-teams`
+## skater_latest_series_clinching_goal
+**URL Template**
+`https://records.nhl.com/site/api/skater-latest-series-clinching-goal`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_most_goals_1st_50_games
+**URL Template**
+`https://records.nhl.com/site/api/skater-most-goals-1st-50-games`
 
 ---
 
-### team_outdoor_totals_period_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_multi_assist_games_career
+**URL Template**
+`https://records.nhl.com/site/api/skater-multi-assist-games-career`
 
-**Path template:** `team-outdoor-totals-period-one-team`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-outdoor-totals-period-one-team`
+## skater_multi_assist_games_season
+**URL Template**
+`https://records.nhl.com/site/api/skater-multi-assist-games-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_multi_goal_games_career
+**URL Template**
+`https://records.nhl.com/site/api/skater-multi-goal-games-career`
 
 ---
 
-### team_period_penalties
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_multi_goal_games_season
+**URL Template**
+`https://records.nhl.com/site/api/skater-multi-goal-games-season`
 
-**Path template:** `team-period-penalties`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-period-penalties`
+## skater_multi_point_games_career
+**URL Template**
+`https://records.nhl.com/site/api/skater-multi-point-games-career`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_multi_point_games_season
+**URL Template**
+`https://records.nhl.com/site/api/skater-multi-point-games-season`
 
 ---
 
-### team_period_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_multipoint_games_career_by_position
+**URL Template**
+`https://records.nhl.com/site/api/skater-multipoint-games-career-by-position`
 
-**Path template:** `team-period-scoring`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-period-scoring`
+## skater_outdoor_fastest_goal_from_period_start
+**URL Template**
+`https://records.nhl.com/site/api/skater-outdoor-fastest-goal-from-period-start`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_outdoor_totals_career
+**URL Template**
+`https://records.nhl.com/site/api/skater-outdoor-totals-career`
 
 ---
 
-### team_period_scoring_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_outdoor_totals_game
+**URL Template**
+`https://records.nhl.com/site/api/skater-outdoor-totals-game`
 
-**Path template:** `team-period-scoring-both-teams`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-period-scoring-both-teams`
+## skater_outdoor_totals_period
+**URL Template**
+`https://records.nhl.com/site/api/skater-outdoor-totals-period`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_period_penalties
+**URL Template**
+`https://records.nhl.com/site/api/skater-period-penalties`
 
 ---
 
-### team_playoff_clinching_game
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_period_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-period-scoring`
 
-**Path template:** `team-playoff-clinching-game`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-clinching-game`
+## skater_period_shots
+**URL Template**
+`https://records.nhl.com/site/api/skater-period-shots`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_playoff_clinching_game
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-clinching-game`
 
 ---
 
-### team_playoff_clinching_game_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_playoff_clinching_game_season
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-clinching-game-season`
 
-**Path template:** `team-playoff-clinching-game-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-clinching-game-season`
+## skater_playoff_clinching_game_series
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-clinching-game-series`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_playoff_clinching_game_totals
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-clinching-game-totals`
 
 ---
 
-### team_playoff_clinching_game_series
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_playoff_elimination_game
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-elimination-game`
 
-**Path template:** `team-playoff-clinching-game-series`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-clinching-game-series`
+## skater_playoff_elimination_game_season
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-elimination-game-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_playoff_elimination_game_series
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-elimination-game-series`
 
 ---
 
-### team_playoff_clinching_game_totals
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_playoff_elimination_game_totals
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-elimination-game-totals`
 
-**Path template:** `team-playoff-clinching-game-totals`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-clinching-game-totals`
+## skater_playoff_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-scoring`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_playoff_streak
+**URL Template**
+`https://records.nhl.com/site/api/skater-playoff-streak`
 
 ---
 
-### team_playoff_elimination_game
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_point_streak
+**URL Template**
+`https://records.nhl.com/site/api/skater-point-streak`
 
-**Path template:** `team-playoff-elimination-game`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-elimination-game`
+## skater_point_streak_multiple_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/skater-point-streak-multiple-playoffs`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_point_streak_start_of_career
+**URL Template**
+`https://records.nhl.com/site/api/skater-point-streak-start-of-career`
 
 ---
 
-### team_playoff_elimination_game_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_real_time_stats_career
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-career`
 
-**Path template:** `team-playoff-elimination-game-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-elimination-game-season`
+## skater_real_time_stats_game_blocked_shots
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-game-blocked-shots`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_real_time_stats_game_faceoffs
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-game-faceoffs`
 
 ---
 
-### team_playoff_elimination_game_series
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_real_time_stats_game_giveaways
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-game-giveaways`
 
-**Path template:** `team-playoff-elimination-game-series`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-elimination-game-series`
+## skater_real_time_stats_game_hits
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-game-hits`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_real_time_stats_game_missed_shots
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-game-missed-shots`
 
 ---
 
-### team_playoff_elimination_game_totals
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_real_time_stats_game_shifts
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-game-shifts`
 
-**Path template:** `team-playoff-elimination-game-totals`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-elimination-game-totals`
+## skater_real_time_stats_game_takeaways
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-game-takeaways`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_real_time_stats_game_time_on_ice
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-game-time-on-ice`
 
 ---
 
-### team_playoff_ot_period_scoring_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_real_time_stats_season
+**URL Template**
+`https://records.nhl.com/site/api/skater-real-time-stats-season`
 
-**Path template:** `team-playoff-ot-period-scoring-both-teams`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-ot-period-scoring-both-teams`
+## skater_regular_plus_playoff_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-regular-plus-playoff-scoring`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_regular_season_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-regular-season-scoring`
 
 ---
 
-### team_playoff_ot_period_scoring_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_rookie_game_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-rookie-game-scoring`
 
-**Path template:** `team-playoff-ot-period-scoring-one-team`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-ot-period-scoring-one-team`
+## skater_scf_career_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-scf-career-scoring`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_scf_game_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-scf-game-scoring`
 
 ---
 
-### team_playoff_ot_shot_totals_both_teams
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_scf_series_scoring
+**URL Template**
+`https://records.nhl.com/site/api/skater-scf-series-scoring`
 
-**Path template:** `team-playoff-ot-shot-totals-both-teams`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-ot-shot-totals-both-teams`
+## skater_scf_streak
+**URL Template**
+`https://records.nhl.com/site/api/skater-scf-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_youngest_3_point_games
+**URL Template**
+`https://records.nhl.com/site/api/skater-youngest-3-point-games`
 
 ---
 
-### team_playoff_ot_shot_totals_one_team
-**Base URL:** `https://records.nhl.com/site/api/`
+## skater_youngest_4_point_games
+**URL Template**
+`https://records.nhl.com/site/api/skater-youngest-4-point-games`
 
-**Path template:** `team-playoff-ot-shot-totals-one-team`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-ot-shot-totals-one-team`
+## skater_youngest_5_point_games
+**URL Template**
+`https://records.nhl.com/site/api/skater-youngest-5-point-games`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## skater_youngest_goal_scorers
+**URL Template**
+`https://records.nhl.com/site/api/skater-youngest-goal-scorers`
 
 ---
-
-### team_playoff_streak_multiple_seasons
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `team-playoff-streak-multiple-seasons`
+# Team
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-streak-multiple-seasons`
+## team
+**URL Template**
+`https://records.nhl.com/site/api/team`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_affiliate
+**URL Template**
+`https://records.nhl.com/site/api/team-affiliate`
 
 ---
 
-### team_playoff_win_streak_one_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_all_time_shootout_records
+**URL Template**
+`https://records.nhl.com/site/api/team-all-time-shootout-records`
 
-**Path template:** `team-playoff-win-streak-one-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-playoff-win-streak-one-season`
+## team_by_game_stats
+**URL Template**
+`https://records.nhl.com/site/api/team-by-game-stats`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_consecutive_series_won
+**URL Template**
+`https://records.nhl.com/site/api/team-consecutive-series-won`
 
 ---
 
-### team_record_april
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_game_consecutive_goals
+**URL Template**
+`https://records.nhl.com/site/api/team-game-consecutive-goals`
 
-**Path template:** `team-record-april`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-record-april`
+## team_game_record_and_scoring
+**URL Template**
+`https://records.nhl.com/site/api/team-game-record-and-scoring`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_game_record_and_scoring_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/team-game-record-and-scoring-both-teams`
 
 ---
 
-### team_record_by_month
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_non_shutout_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-non-shutout-streak`
 
-**Path template:** `team-record-by-month`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-record-by-month`
+## team_outdoor_fastest_2_goals_from_period_start_one_team
+**URL Template**
+`https://records.nhl.com/site/api/team-outdoor-fastest-2-goals-from-period-start-one-team`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_outdoor_fastest_2_goals_one_team
+**URL Template**
+`https://records.nhl.com/site/api/team-outdoor-fastest-2-goals-one-team`
 
 ---
 
-### team_record_december
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_outdoor_totals_career
+**URL Template**
+`https://records.nhl.com/site/api/team-outdoor-totals-career`
 
-**Path template:** `team-record-december`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-record-december`
+## team_outdoor_totals_game_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/team-outdoor-totals-game-both-teams`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_outdoor_totals_game_one_team
+**URL Template**
+`https://records.nhl.com/site/api/team-outdoor-totals-game-one-team`
 
 ---
 
-### team_record_february
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_outdoor_totals_period_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/team-outdoor-totals-period-both-teams`
 
-**Path template:** `team-record-february`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-record-february`
+## team_outdoor_totals_period_one_team
+**URL Template**
+`https://records.nhl.com/site/api/team-outdoor-totals-period-one-team`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_period_penalties
+**URL Template**
+`https://records.nhl.com/site/api/team-period-penalties`
 
 ---
 
-### team_record_january
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_period_scoring
+**URL Template**
+`https://records.nhl.com/site/api/team-period-scoring`
 
-**Path template:** `team-record-january`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-record-january`
+## team_period_scoring_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/team-period-scoring-both-teams`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_playoff_clinching_game
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-clinching-game`
 
 ---
 
-### team_record_march
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_playoff_clinching_game_season
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-clinching-game-season`
 
-**Path template:** `team-record-march`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-record-march`
+## team_playoff_clinching_game_series
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-clinching-game-series`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_playoff_clinching_game_totals
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-clinching-game-totals`
 
 ---
 
-### team_record_november
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_playoff_elimination_game
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-elimination-game`
 
-**Path template:** `team-record-november`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-record-november`
+## team_playoff_elimination_game_season
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-elimination-game-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_playoff_elimination_game_series
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-elimination-game-series`
 
 ---
 
-### team_record_october
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_playoff_elimination_game_totals
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-elimination-game-totals`
 
-**Path template:** `team-record-october`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-record-october`
+## team_playoff_ot_period_scoring_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-ot-period-scoring-both-teams`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_playoff_ot_period_scoring_one_team
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-ot-period-scoring-one-team`
 
 ---
 
-### team_season_home_loss_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_playoff_ot_shot_totals_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-ot-shot-totals-both-teams`
 
-**Path template:** `team-season-home-loss-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-loss-streak`
+## team_playoff_ot_shot_totals_one_team
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-ot-shot-totals-one-team`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_playoff_streak_multiple_seasons
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-streak-multiple-seasons`
 
 ---
 
-### team_season_home_loss_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_playoff_win_streak_one_season
+**URL Template**
+`https://records.nhl.com/site/api/team-playoff-win-streak-one-season`
 
-**Path template:** `team-season-home-loss-streak-start-of-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-loss-streak-start-of-season`
+## team_record_april
+**URL Template**
+`https://records.nhl.com/site/api/team-record-april`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_record_by_month
+**URL Template**
+`https://records.nhl.com/site/api/team-record-by-month`
 
 ---
 
-### team_season_home_point_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_record_december
+**URL Template**
+`https://records.nhl.com/site/api/team-record-december`
 
-**Path template:** `team-season-home-point-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-point-streak`
+## team_record_february
+**URL Template**
+`https://records.nhl.com/site/api/team-record-february`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_record_january
+**URL Template**
+`https://records.nhl.com/site/api/team-record-january`
 
 ---
 
-### team_season_home_point_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_record_march
+**URL Template**
+`https://records.nhl.com/site/api/team-record-march`
 
-**Path template:** `team-season-home-point-streak-start-of-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-point-streak-start-of-season`
+## team_record_november
+**URL Template**
+`https://records.nhl.com/site/api/team-record-november`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_record_october
+**URL Template**
+`https://records.nhl.com/site/api/team-record-october`
 
 ---
 
-### team_season_home_undefeated_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_home_loss_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-loss-streak`
 
-**Path template:** `team-season-home-undefeated-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-undefeated-streak`
+## team_season_home_loss_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-loss-streak-start-of-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_home_point_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-point-streak`
 
 ---
 
-### team_season_home_undefeated_streak_incl_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_home_point_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-point-streak-start-of-season`
 
-**Path template:** `team-season-home-undefeated-streak-incl-playoffs`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-undefeated-streak-incl-playoffs`
+## team_season_home_undefeated_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-undefeated-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_home_undefeated_streak_incl_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-undefeated-streak-incl-playoffs`
 
 ---
 
-### team_season_home_undefeated_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_home_undefeated_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-undefeated-streak-start-of-season`
 
-**Path template:** `team-season-home-undefeated-streak-start-of-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-undefeated-streak-start-of-season`
+## team_season_home_win_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-win-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_home_win_streak_incl_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-win-streak-incl-playoffs`
 
 ---
 
-### team_season_home_win_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_home_win_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-win-streak-start-of-season`
 
-**Path template:** `team-season-home-win-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-win-streak`
+## team_season_home_winless_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-winless-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_home_winless_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-home-winless-streak-start-of-season`
 
 ---
 
-### team_season_home_win_streak_incl_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_loss_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-loss-streak`
 
-**Path template:** `team-season-home-win-streak-incl-playoffs`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-win-streak-incl-playoffs`
+## team_season_loss_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-loss-streak-start-of-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_overtime_games
+**URL Template**
+`https://records.nhl.com/site/api/team-season-overtime-games`
 
 ---
 
-### team_season_home_win_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_point_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-point-streak`
 
-**Path template:** `team-season-home-win-streak-start-of-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-win-streak-start-of-season`
+## team_season_point_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-point-streak-start-of-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_record_and_scoring
+**URL Template**
+`https://records.nhl.com/site/api/team-season-record-and-scoring`
 
 ---
 
-### team_season_home_winless_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_road_loss_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-loss-streak`
 
-**Path template:** `team-season-home-winless-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-winless-streak`
+## team_season_road_loss_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-loss-streak-start-of-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_road_point_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-point-streak`
 
 ---
 
-### team_season_home_winless_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_road_point_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-point-streak-start-of-season`
 
-**Path template:** `team-season-home-winless-streak-start-of-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-home-winless-streak-start-of-season`
+## team_season_road_undefeated_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-undefeated-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_road_undefeated_streak_incl_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-undefeated-streak-incl-playoffs`
 
 ---
 
-### team_season_loss_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_road_undefeated_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-undefeated-streak-start-of-season`
 
-**Path template:** `team-season-loss-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-loss-streak`
+## team_season_road_win_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-win-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_road_win_streak_incl_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-win-streak-incl-playoffs`
 
 ---
 
-### team_season_loss_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_road_win_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-win-streak-start-of-season`
 
-**Path template:** `team-season-loss-streak-start-of-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-loss-streak-start-of-season`
+## team_season_road_winless_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-winless-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_road_winless_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-road-winless-streak-start-of-season`
 
 ---
 
-### team_season_overtime_games
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_shootout_records
+**URL Template**
+`https://records.nhl.com/site/api/team-season-shootout-records`
 
-**Path template:** `team-season-overtime-games`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-overtime-games`
+## team_season_shutout_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-shutout-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_undefeated_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-undefeated-streak`
 
 ---
 
-### team_season_point_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_undefeated_streak_incl_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/team-season-undefeated-streak-incl-playoffs`
 
-**Path template:** `team-season-point-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-point-streak`
+## team_season_undefeated_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-undefeated-streak-start-of-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_win_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-win-streak`
 
 ---
 
-### team_season_point_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_win_streak_incl_playoffs
+**URL Template**
+`https://records.nhl.com/site/api/team-season-win-streak-incl-playoffs`
 
-**Path template:** `team-season-point-streak-start-of-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-point-streak-start-of-season`
+## team_season_win_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-win-streak-start-of-season`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_season_winless_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-winless-streak`
 
 ---
 
-### team_season_record_and_scoring
-**Base URL:** `https://records.nhl.com/site/api/`
+## team_season_winless_streak_start_of_season
+**URL Template**
+`https://records.nhl.com/site/api/team-season-winless-streak-start-of-season`
 
-**Path template:** `team-season-record-and-scoring`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-record-and-scoring`
+## team_season_shutout_streak
+**URL Template**
+`https://records.nhl.com/site/api/team-season-shutout-streak`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## team_stats
+**URL Template**
+`https://records.nhl.com/site/api/team-stats`
 
 ---
 
-### team_season_road_loss_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+# Draft
 
-**Path template:** `team-season-road-loss-streak`
+## draft
+**URL Template**
+`https://records.nhl.com/site/api/draft`
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-loss-streak`
+---
 
-**Path parameters:** (none)
+## draft_amateurTeams
+**URL Template**
+`https://records.nhl.com/site/api/draft/amateurTeams`
 
-**Query parameters (documented):** (none)
+**Query Parameters**
+| Name      | Type |
+|:----------|:-----|
+| draftYear | int  |
 
 ---
 
-### team_season_road_loss_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## draft_byTeam
+**URL Template**
+`https://records.nhl.com/site/api/draft/byTeam/{teamId}`
 
-**Path template:** `team-season-road-loss-streak-start-of-season`
+**Path Parameters**
+| Name   | Regex |
+|:-------|:------|
+| teamId | NA    |
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-loss-streak-start-of-season`
+---
 
-**Path parameters:** (none)
+## draft_countries
+**URL Template**
+`https://records.nhl.com/site/api/draft/countries`
 
-**Query parameters (documented):** (none)
+**Query Parameters**
+| Name      | Type |
+|:----------|:-----|
+| draftYear | int  |
 
 ---
-
-### team_season_road_point_streak
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `team-season-road-point-streak`
+## draft_id
+**URL Template**
+`https://records.nhl.com/site/api/draft/{id}`
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-point-streak`
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## draft_lottery_odds
+**URL Template**
+`https://records.nhl.com/site/api/draft-lottery-odds`
 
 ---
 
-### team_season_road_point_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## draft_lottery_odds_all_time
+**URL Template**
+`https://records.nhl.com/site/api/draft-lottery-odds-all-time`
 
-**Path template:** `team-season-road-point-streak-start-of-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-point-streak-start-of-season`
+## draft_lottery_picks
+**URL Template**
+`https://records.nhl.com/site/api/draft-lottery-picks`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## draft_master
+**URL Template**
+`https://records.nhl.com/site/api/draft-master`
 
 ---
-
-### team_season_road_undefeated_streak
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `team-season-road-undefeated-streak`
+## draft_prospect
+**URL Template**
+`https://records.nhl.com/site/api/draft-prospect`
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-undefeated-streak`
+---
 
-**Path parameters:** (none)
+## draft_prospect_id
+**URL Template**
+`https://records.nhl.com/site/api/draft-prospect/{id}`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| id   | NA    |
 
 ---
 
-### team_season_road_undefeated_streak_incl_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
+## draft_roundNumbers
+**URL Template**
+`https://records.nhl.com/site/api/draft/roundNumbers`
 
-**Path template:** `team-season-road-undefeated-streak-incl-playoffs`
+**Query Parameters**
+| Name      | Type |
+|:----------|:-----|
+| draftYear | int  |
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-undefeated-streak-incl-playoffs`
+---
 
-**Path parameters:** (none)
+## draft_teams
+**URL Template**
+`https://records.nhl.com/site/api/draft/teams`
 
-**Query parameters (documented):** (none)
+**Query Parameters**
+| Name      | Type |
+|:----------|:-----|
+| startYear | int  |
+| endYear   | int  |
 
 ---
 
-### team_season_road_undefeated_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## draft_lottery_odds_all_time
+**URL Template**
+`https://records.nhl.com/site/api/draft-lottery-odds-all-time`
 
-**Path template:** `team-season-road-undefeated-streak-start-of-season`
+---
+
+# Playoff
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-undefeated-streak-start-of-season`
+## playoff_captains
+**URL Template**
+`https://records.nhl.com/site/api/playoff-captains`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## playoff_franchise_game_by_game_records
+**URL Template**
+`https://records.nhl.com/site/api/playoff-franchise-game-by-game-records`
 
 ---
 
-### team_season_road_win_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## playoff_franchise_vs_team
+**URL Template**
+`https://records.nhl.com/site/api/playoff-franchise-vs-team`
 
-**Path template:** `team-season-road-win-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-win-streak`
+## playoff_game_overtime_scoring
+**URL Template**
+`https://records.nhl.com/site/api/playoff-game-overtime-scoring`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## playoff_goalie_series_stats
+**URL Template**
+`https://records.nhl.com/site/api/playoff-goalie-series-stats`
 
 ---
 
-### team_season_road_win_streak_incl_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
+## playoff_round_robin_game
+**URL Template**
+`https://records.nhl.com/site/api/playoff-round-robin-game`
 
-**Path template:** `team-season-road-win-streak-incl-playoffs`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-win-streak-incl-playoffs`
+## playoff_series
+**URL Template**
+`https://records.nhl.com/site/api/playoff-series`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## playoff_series_byFinal
+**URL Template**
+`https://records.nhl.com/site/api/playoff-series/byFinal`
 
 ---
 
-### team_season_road_win_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## playoff_series_bySeason
+**URL Template**
+`https://records.nhl.com/site/api/playoff-series/bySeason/{seasonId}`
 
-**Path template:** `team-season-road-win-streak-start-of-season`
+**Path Parameters**
+| Name     | Regex |
+|:---------|:------|
+| seasonId | NA    |
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-win-streak-start-of-season`
+---
 
-**Path parameters:** (none)
+## playoff_series_bySeries
+**URL Template**
+`https://records.nhl.com/site/api/playoff-series/bySeries/{seriesLetter}`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name         | Regex |
+|:------------|:------|
+| seriesLetter | NA    |
 
 ---
 
-### team_season_road_winless_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## playoff_skater_series_stats
+**URL Template**
+`https://records.nhl.com/site/api/playoff-skater-series-stats`
 
-**Path template:** `team-season-road-winless-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-winless-streak`
+## playoff_team_series_stats
+**URL Template**
+`https://records.nhl.com/site/api/playoff-team-series-stats`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## playoff_team_series_stats_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/playoff-team-series-stats-both-teams`
 
 ---
 
-### team_season_road_winless_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+# Trophy
 
-**Path template:** `team-season-road-winless-streak-start-of-season`
+## trophy
+**URL Template**
+`https://records.nhl.com/site/api/trophy`
 
-**URL template:** `https://records.nhl.com/site/api/team-season-road-winless-streak-start-of-season`
-
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## trophy_franchise_trophy_categories
+**URL Template**
+`https://records.nhl.com/site/api/trophy/franchise-trophy-categories`
 
 ---
 
-### team_season_shootout_records
-**Base URL:** `https://records.nhl.com/site/api/`
+## trophy_trophy_categories
+**URL Template**
+`https://records.nhl.com/site/api/trophy/trophy-categories`
 
-**Path template:** `team-season-shootout-records`
-
-**URL template:** `https://records.nhl.com/site/api/team-season-shootout-records`
+---
 
-**Path parameters:** (none)
+## trophy_trophy_categories_franchiseId
+**URL Template**
+`https://records.nhl.com/site/api/trophy/trophy-categories/{franchiseId}`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name        | Regex |
+|:------------|:------|
+| franchiseId | NA    |
 
 ---
 
-### team_season_shutout_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+# Award
 
-**Path template:** `team-season-shutout-streak`
+## award_details
+**URL Template**
+`https://records.nhl.com/site/api/award-details`
+
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-shutout-streak`
+## award_details_franchiseId
+**URL Template**
+`https://records.nhl.com/site/api/award-details/{franchiseId}`
 
-**Path parameters:** (none)
+**Path Parameters**
+| Name        | Regex |
+|:------------|:------|
+| franchiseId | NA    |
 
-**Query parameters (documented):** (none)
+**Query Parameters**
+| Name             | Type |
+|:-----------------|:-----|
+| trophyCategoryId | int  |
 
 ---
 
-### team_season_undefeated_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## award_details_trophy_season
+**URL Template**
+`https://records.nhl.com/site/api/award-details/trophy/{trophyId}/season/{seasonId}`
 
-**Path template:** `team-season-undefeated-streak`
+**Path Parameters**
+| Name     | Regex |
+|:---------|:------|
+| trophyId | NA    |
+| seasonId | NA    |
 
-**URL template:** `https://records.nhl.com/site/api/team-season-undefeated-streak`
+---
 
-**Path parameters:** (none)
+# Hall of Fame
 
-**Query parameters (documented):** (none)
+## hof_office
+**URL Template**
+`https://records.nhl.com/site/api/hof/office`
 
 ---
-
-### team_season_undefeated_streak_incl_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `team-season-undefeated-streak-incl-playoffs`
+## hof_office_officeId
+**URL Template**
+`https://records.nhl.com/site/api/hof/office/{officeId}`
 
-**URL template:** `https://records.nhl.com/site/api/team-season-undefeated-streak-incl-playoffs`
+**Path Parameters**
+| Name     | Regex |
+|:---------|:------|
+| officeId | NA    |
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## hof_players
+**URL Template**
+`https://records.nhl.com/site/api/hof/players`
 
 ---
 
-### team_season_undefeated_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## hof_players_officeId
+**URL Template**
+`https://records.nhl.com/site/api/hof/players/{officeId}`
 
-**Path template:** `team-season-undefeated-streak-start-of-season`
+**Path Parameters**
+| Name     | Regex |
+|:---------|:------|
+| officeId | NA    |
 
-**URL template:** `https://records.nhl.com/site/api/team-season-undefeated-streak-start-of-season`
+---
 
-**Path parameters:** (none)
+# Officials
 
-**Query parameters (documented):** (none)
+## officials
+**URL Template**
+`https://records.nhl.com/site/api/officials`
 
 ---
 
-### team_season_win_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## officials_type
+**URL Template**
+`https://records.nhl.com/site/api/officials/{type}`
 
-**Path template:** `team-season-win-streak`
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| type | NA    |
 
-**URL template:** `https://records.nhl.com/site/api/team-season-win-streak`
+---
 
-**Path parameters:** (none)
+# Other
 
-**Query parameters (documented):** (none)
+## combine
+**URL Template**
+`https://records.nhl.com/site/api/combine`
 
 ---
-
-### team_season_win_streak_incl_playoffs
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `team-season-win-streak-incl-playoffs`
+## content_module_
+**URL Template**
+`https://records.nhl.com/site/api/{franchiseTricode}/content/module/{templateKey}`
 
-**URL template:** `https://records.nhl.com/site/api/team-season-win-streak-incl-playoffs`
+**Path Parameters**
+| Name             | Regex |
+|:-----------------|:------|
+| franchiseTricode | NA    |
+| templateKey      | NA    |
 
-**Path parameters:** (none)
+**Query Parameters**
+| Name       | Type   |
+|:-----------|:-------|
+| cayenneExp | string |
 
-**Query parameters (documented):** (none)
-
 ---
-
-### team_season_win_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `team-season-win-streak-start-of-season`
+## content_module_by_season
+**URL Template**
+`https://records.nhl.com/site/api/content-module-by-season/{templateKey}/{seasonId}`
 
-**URL template:** `https://records.nhl.com/site/api/team-season-win-streak-start-of-season`
+**Path Parameters**
+| Name        | Regex |
+|:------------|:------|
+| templateKey | NA    |
+| seasonId    | NA    |
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## game_winning_goals_stanley_cup
+**URL Template**
+`https://records.nhl.com/site/api/game-winning-goals-stanley-cup`
 
 ---
 
-### team_season_winless_streak
-**Base URL:** `https://records.nhl.com/site/api/`
+## international_both_teams_game_record
+**URL Template**
+`https://records.nhl.com/site/api/international-both-teams-game-record`
 
-**Path template:** `team-season-winless-streak`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-winless-streak`
+## international_both_teams_period_record
+**URL Template**
+`https://records.nhl.com/site/api/international-both-teams-period-record`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## international_fastest_skater_goals
+**URL Template**
+`https://records.nhl.com/site/api/international-fastest-skater-goals`
 
 ---
 
-### team_season_winless_streak_start_of_season
-**Base URL:** `https://records.nhl.com/site/api/`
+## international_fastest_three_goals_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/international-fastest-three-goals-both-teams`
 
-**Path template:** `team-season-winless-streak-start-of-season`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-season-winless-streak-start-of-season`
+## international_fastest_three_goals_one_skater
+**URL Template**
+`https://records.nhl.com/site/api/international-fastest-three-goals-one-skater`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## international_fastest_three_goals_one_team
+**URL Template**
+`https://records.nhl.com/site/api/international-fastest-three-goals-one-team`
 
 ---
 
-### team_stats
-**Base URL:** `https://records.nhl.com/site/api/`
+## international_fastest_two_goals_both_teams
+**URL Template**
+`https://records.nhl.com/site/api/international-fastest-two-goals-both-teams`
 
-**Path template:** `team-stats`
+---
 
-**URL template:** `https://records.nhl.com/site/api/team-stats`
+## international_fastest_two_goals_one_skater
+**URL Template**
+`https://records.nhl.com/site/api/international-fastest-two-goals-one-skater`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## international_fastest_two_goals_one_team
+**URL Template**
+`https://records.nhl.com/site/api/international-fastest-two-goals-one-team`
 
 ---
 
-### three_or_more_goal_games_career
-**Base URL:** `https://records.nhl.com/site/api/`
+## international_goaltender_career_record
+**URL Template**
+`https://records.nhl.com/site/api/international-goaltender-career-record`
 
-**Path template:** `three-or-more-goal-games-career`
+---
 
-**URL template:** `https://records.nhl.com/site/api/three-or-more-goal-games-career`
+## international_goaltender_game_record
+**URL Template**
+`https://records.nhl.com/site/api/international-goaltender-game-record`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## international_goaltender_period_record
+**URL Template**
+`https://records.nhl.com/site/api/international-goaltender-period-record`
 
 ---
 
-### trophy
-**Base URL:** `https://records.nhl.com/site/api/`
+## international_goaltender_tournament_record
+**URL Template**
+`https://records.nhl.com/site/api/international-goaltender-tournament-record`
 
-**Path template:** `trophy`
+---
 
-**URL template:** `https://records.nhl.com/site/api/trophy`
+## international_playoff_series_details
+**URL Template**
+`https://records.nhl.com/site/api/international-playoff-series-details`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## international_skater_career_record
+**URL Template**
+`https://records.nhl.com/site/api/international-skater-career-record`
 
 ---
 
-### trophy_franchise_trophy_categories
-**Base URL:** `https://records.nhl.com/site/api/`
+## international_skater_game_record
+**URL Template**
+`https://records.nhl.com/site/api/international-skater-game-record`
 
-**Path template:** `trophy/franchise-trophy-categories`
+---
 
-**URL template:** `https://records.nhl.com/site/api/trophy/franchise-trophy-categories`
+## international_skater_penalty_shots
+**URL Template**
+`https://records.nhl.com/site/api/international-skater-penalty-shots`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## international_skater_period_record
+**URL Template**
+`https://records.nhl.com/site/api/international-skater-period-record`
 
 ---
 
-### trophy_trophy_categories
-**Base URL:** `https://records.nhl.com/site/api/`
+## international_skater_short_handed_goals
+**URL Template**
+`https://records.nhl.com/site/api/international-skater-short-handed-goals`
 
-**Path template:** `trophy/trophy-categories`
+---
 
-**URL template:** `https://records.nhl.com/site/api/trophy/trophy-categories`
+## international_skater_tournament_record
+**URL Template**
+`https://records.nhl.com/site/api/international-skater-tournament-record`
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## international_team_all_time_record
+**URL Template**
+`https://records.nhl.com/site/api/international-team-all-time-record`
 
 ---
 
-### trophy_trophy_categories_franchiseId
-**Base URL:** `https://records.nhl.com/site/api/`
+## international_team_game_record
+**URL Template**
+`https://records.nhl.com/site/api/international-team-game-record`
 
-**Path template:** `trophy/trophy-categories/{franchiseId}`
+---
 
-**URL template:** `https://records.nhl.com/site/api/trophy/trophy-categories/{franchiseId}`
+## international_team_period_record
+**URL Template**
+`https://records.nhl.com/site/api/international-team-period-record`
 
-**Path parameters:**
-|name        |regex |
-|:-----------|:-----|
-|franchiseId |NA    |
+---
 
-**Query parameters (documented):** (none)
+## international_team_tournament_record
+**URL Template**
+`https://records.nhl.com/site/api/international-team-tournament-record`
 
 ---
-
-### venue
-**Base URL:** `https://records.nhl.com/site/api/`
 
-**Path template:** `venue`
+## international_tournament_winner
+**URL Template**
+`https://records.nhl.com/site/api/international-tournament-winner`
 
-**URL template:** `https://records.nhl.com/site/api/venue`
+---
 
-**Path parameters:** (none)
+## menu
+**URL Template**
+`https://records.nhl.com/site/api/{franchiseTricode}/menu`
 
-**Query parameters (documented):** (none)
+**Path Parameters**
+| Name             | Regex |
+|:-----------------|:------|
+| franchiseTricode | NA    |
 
 ---
 
-### yearly_playoff_series_details
-**Base URL:** `https://records.nhl.com/site/api/`
+## meta_data
+**URL Template**
+`https://records.nhl.com/site/api/meta-data/{path}`
 
-**Path template:** `yearly-playoff-series-details`
+**Path Parameters**
+| Name | Regex |
+|:-----|:------|
+| path | .*    |
 
-**URL template:** `https://records.nhl.com/site/api/yearly-playoff-series-details`
+**Query Parameters**
+| Name   | Type   |
+|:-------|:-------|
+| season | string |
 
-**Path parameters:** (none)
+---
 
-**Query parameters (documented):** (none)
+## phwa_all_star_team
+**URL Template**
+`https://records.nhl.com/site/api/phwa-all-star-team`
 
 ---
+
+## record_detail
+**URL Template**
+`https://records.nhl.com/site/api/{franchiseTricode}/record-detail`
 
-***
+**Path Parameters**
+| Name             | Regex |
+|:-----------------|:------|
+| franchiseTricode | NA    |
